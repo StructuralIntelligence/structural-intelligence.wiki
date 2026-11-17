@@ -1,7 +1,7 @@
 Structural Intelligence
 Start
 [[Home]]
-[[Navigation-and-Knowledge-Map]]
+[[Navigation‐and‐Knowledge‐Map]]
 Foundation
 [[What-Is-Structural-Intelligence]]
 [[Ten-Commandments-of-Structural-Intelligence]]
