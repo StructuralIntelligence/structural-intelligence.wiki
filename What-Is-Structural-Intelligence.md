@@ -1,6 +1,6 @@
 ## Universal Definition
 
-Structural Intelligence is the universal capacity of any system to preserve, stabilize, and extend its own structure across time, conditions, and scale.
+Structural Intelligence is the active capacity to identify, understand, create, analyze, strengthen, stabilize, preserve, adapt, and evolve structures across time, conditions, and scale.
 
 Structural Intelligence provides a framework for understanding how systems are built, how they function, how they fail, and how they adapt.
 
@@ -18,44 +18,39 @@ Everything depends upon structure.
 
 Examples include:
 
-- Buildings
-- Organizations
-- Governments
-- Ecosystems
-- Families
-- Habits
-- Knowledge Systems
-- Technologies
-- Artificial Intelligence
+* Buildings
+* Organizations
+* Governments
+* Ecosystems
+* Families
+* Habits
+* Knowledge Systems
+* Technologies
+* Artificial Intelligence
 
 Some structures are visible.
 
 Some structures are invisible.
 
-All structures influence stability, adaptation, and continuity.
+All structures experience pressure, structural drift, adaptation, stabilization, and continuity.
 
 ---
 
 ## Structural Intelligence Across Domains
 
 ### Engineering
-
 Structural Intelligence helps explain how physical systems maintain strength, stability, and resilience under load.
 
 ### Organizations
-
 Structural Intelligence helps identify communication failures, role confusion, operational friction, and growth bottlenecks.
 
 ### Personal Development
-
 Structural Intelligence helps individuals understand habits, routines, beliefs, boundaries, relationships, and identity.
 
 ### Nature
-
 Structural Intelligence is visible throughout nature in adaptation, evolution, resilience, and ecosystem balance.
 
 ### Technology and AI
-
 Structural Intelligence supports the mapping, analysis, optimization, and governance of structured systems.
 
 ---
@@ -63,69 +58,95 @@ Structural Intelligence supports the mapping, analysis, optimization, and govern
 ## Why Structure Matters
 
 Strong structures create:
-
-- Stability
-- Clarity
-- Alignment
-- Resilience
-- Continuity
-- Growth
+* Stability
+* Clarity
+* Alignment
+* Resilience
+* Continuity
+* Growth
 
 Weak structures create:
+* Confusion
+* Friction
+* Instability
+* Failure
+* Drift
 
-- Confusion
-- Friction
-- Instability
-- Failure
-- Drift
+---
+
+## The Tree of Structural Intelligence
+
+The Tree of Structural Intelligence serves as the visual map of the Structural Intelligence framework.
+
+While the Atlas Dictionary defines the language of Structural Intelligence, the Tree illustrates how foundational principles emerge, experience pressure, record structural drift, diverge through the Structural Intelligence Paradox, and produce the observable outcomes that determine survival and evolution.
+
+Topics include:
+* Root System
+* Structural Intelligence (SI)
+* Core Rings
+* Structural Drift
+* Structural Intelligence Paradox
+* Preservation-Oriented Structural Intelligence (POSI)
+* Extraction-Oriented Structural Intelligence (EOSI)
+* Observable Outcomes
+* Survival
+* Evolution
+* Full Circle Principle
+
+→ [[Tree-of-Structural-Intelligence]]
 
 ---
 
 ## Relationship to the Structural Intelligence Framework
 
-Structural Intelligence
-↓
-Ten Commandments
-↓
-Structural Intelligence Doctrine
-↓
-SI = No SI
-↓
-Atlas Dictionary
-↓
-Structural Intelligence Universe
-↓
-Structural Intelligence Canon
+Structural Intelligence  
+↓  
+Ten Commandments  
+↓  
+Structural Intelligence Doctrine  
+↓  
+SI = No SI  
+↓  
+Tree of Structural Intelligence  
+↓  
+Atlas Dictionary  
+↓  
+Structural Intelligence Universe  
+↓  
+Structural Intelligence Canon  
 
 ---
 
 ## Related Pages
 
-- [[Ten-Commandments-of-Structural-Intelligence]]
-- [[Structural-Intelligence-Doctrine]]
-- [[Atlas-Dictionary-of-Structural-Intelligence]]
-- [[Structural-Intelligence-Universe]]
-- [[Structural-Intelligence-Canon]]
+* [[Ten-Commandments-of-Structural-Intelligence]]
+* [[Structural-Intelligence-Doctrine]]
+* [[Tree-of-Structural-Intelligence]]
+* [[Atlas-Dictionary-of-Structural-Intelligence]]
+* [[Structural-Intelligence-Universe]]
+* [[Structural-Intelligence-Canon]]
 
 ---
 
 ## Visual Architecture
 
-Universal Tree:
+🌳 **Tree of Structural Intelligence**
 
-https://structuralintelligence.llc/universal-tree.png
+The canonical visual map of the Structural Intelligence framework.
+
+See:  
+→ [[Tree-of-Structural-Intelligence]]
 
 ---
 
 ## Official Resources
 
-Website:
-https://structuralintelligence.llc
+**Website:**  
+[https://structuralintelligence.llc](https://structuralintelligence.llc)
 
-Publications:
-https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8
+**Publications:**  
+[https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
 
 ---
 
-© 2026 Structural Intelligence LLC 
-
+© 2026 Structural Intelligence LLC — Zenith Division
