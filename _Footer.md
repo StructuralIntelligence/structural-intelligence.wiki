@@ -109,9 +109,10 @@ Related Pages
 [[Structural-Intelligence-Universe]]
 [[Structural-Intelligence-Canon]]
 [[SI-No-SI]]
-Visual Architecture
-Universal Tree:
 
+Visual Architecture
+
+Universal Tree:
 https://structuralintelligence.llc/universal-tree.png
 
 Official Resources
