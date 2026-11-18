@@ -1,13 +1,12 @@
-Welcome to the structural-intelligence wiki!
 # Structural Intelligence™ Wiki
 
 ## The Architecture of Everything
 
 Welcome to the official Structural Intelligence™ Wiki.
 
-Structural Intelligence is the study of structure and the principles that govern stability, adaptation, preservation, continuity, and evolution across all systems. It provides a universal framework for understanding how structures form, operate, fail, recover, and grow.
+Structural Intelligence is the study of structure and the principles that govern stability, structural drift, adaptation, preservation, extraction, continuity, and evolution across all systems. It provides a universal framework for understanding how structures form, operate, drift, recover, and grow.
 
-This wiki serves as the primary navigation portal for the Structural Intelligence knowledge ecosystem and provides access to the core doctrine, foundational definitions, reference works, educational resources, and future expansions of the field.
+This wiki serves as the primary navigation portal for the Structural Intelligence knowledge ecosystem and provides access to the core doctrine, foundational definitions, canonical visual models, reference works, educational resources, and future expansions of the field.
 
 ---
 
@@ -23,10 +22,10 @@ This wiki serves as the primary navigation portal for the Structural Intelligenc
 
 The foundational introduction to the Structural Intelligence field.
 
-- Definition of Structural Intelligence
-- Universal application of structure
-- Real\-world examples
-- Foundational concepts
+* Definition of Structural Intelligence
+* Universal application of structure
+* Structural drift and pathway neutrality
+* Foundational concepts
 
 → [[What Is Structural Intelligence]]
 
@@ -36,12 +35,12 @@ The foundational introduction to the Structural Intelligence field.
 
 The ten governing principles of structure.
 
-- Stability
-- Alignment
-- Feedback
-- Resilience
-- Boundaries
-- Continuity
+* Stability
+* Alignment
+* Feedback
+* Resilience
+* Boundaries
+* Continuity
 
 → [[Ten Commandments of Structural Intelligence]]
 
@@ -51,12 +50,53 @@ The ten governing principles of structure.
 
 The primary doctrine and ontology of the field.
 
-- Structural Intelligence Universe
-- Division Architecture
-- AI Governance Model
-- Structural Laws
+* Structural Intelligence Universe
+* Division Architecture
+* AI Governance Model
+* Structural Laws
 
 → [[Structural Intelligence Doctrine]]
+
+---
+
+# Framework Architecture
+
+### 🌳 Tree of Structural Intelligence
+
+The canonical visual model of Structural Intelligence.
+
+While the Atlas Dictionary defines the language of Structural Intelligence, the Tree illustrates how foundational principles emerge, experience pressure, record structural drift, diverge through the Structural Intelligence Paradox, and ultimately produce the observable outcomes that determine survival and evolution.
+
+Topics include:
+
+* Root System
+* Structural Intelligence (SI)
+* Core Rings & Structural Drift
+* Structural Intelligence Paradox
+* Preservation-Oriented Structural Intelligence (POSI)
+* Extraction-Oriented Structural Intelligence (EOSI)
+* Observable Outcomes
+* Full Circle Principle
+
+→ [[Tree of Structural Intelligence]]
+
+---
+
+### 🌌 Structural Intelligence Universe
+
+The organizational architecture of the Structural Intelligence ecosystem.
+
+Universe ↓ Galaxies (Divisions) ↓ Domains ↓ Artifacts ↓ Protocols ↓ AI Engines ↓ Observable Outcomes
+
+→ [[Structural Intelligence Universe]]
+
+---
+
+### 📜 Structural Intelligence Canon
+
+The authoritative collection of doctrine, visual models, books, dictionaries, educational materials, and future works that define the Structural Intelligence field.
+
+→ [[Structural Intelligence Canon]]
 
 ---
 
@@ -66,7 +106,7 @@ The primary doctrine and ontology of the field.
 
 The official lexicon of the Structural Intelligence field.
 
-The Atlas Dictionary establishes the language layer of Structural Intelligence through dual\-definition architecture and standardized terminology.
+The Atlas Dictionary establishes the language layer of Structural Intelligence through dual-definition architecture, Tree Anatomy cross-references, and standardized terminology.
 
 → [[Atlas Dictionary of Structural Intelligence]]
 
@@ -78,33 +118,13 @@ The introductory doctrine volume establishing the Origin Law of Structure.
 
 Topics include:
 
-- Structural Blindness
-- Recognition Mechanics
-- Identity Architecture
-- Universal Doctrine
-- Ultimate Self
+* Structural Blindness
+* Recognition Mechanics
+* Identity Architecture
+* Universal Doctrine
+* Ultimate Self
 
 → [[SI = No SI]]
-
----
-
-# Framework Architecture
-
-### 🌌 Structural Intelligence Universe
-
-The organizational architecture of the Structural Intelligence ecosystem.
-
-Universe ↓ Galaxies (Divisions) ↓ Domains ↓ Artifacts ↓ Protocols ↓ AI Engines
-
-→ [[Structural Intelligence Universe]]
-
----
-
-### 📜 Structural Intelligence Canon
-
-The authoritative collection of doctrine, books, dictionaries, educational materials, and future works that define the Structural Intelligence field.
-
-→ [[Structural Intelligence Canon]]
 
 ---
 
@@ -112,26 +132,20 @@ The authoritative collection of doctrine, books, dictionaries, educational mater
 
 Current Structural Intelligence divisions include:
 
-- Sentinel Division
-- Atlas Division
-- Rare Air Division
-- CrownShield Division
-- Structural Intelligence Academy
-- Zenith Division
+* Sentinel Division
+* Atlas Division
+* Rare Air Division
+* CrownShield Division
+* Structural Intelligence Academy
+* Zenith Division
 
-Each division operates within the Structural Intelligence Universe while remaining anchored to the core doctrine and governing principles.
+Each division operates within the Structural Intelligence Universe while remaining anchored to the core doctrine and governing principles. Additional divisions emerge wherever structure exists.
 
 ---
 
-# Visual Architecture
+# Visual Reference
 
-### Universal Tree
-
-The Universal Tree provides a visual representation of the Structural Intelligence hierarchy and ecosystem architecture.
-
-🌳 Universal Tree:
-
-[https://structuralintelligence.llc/universal\-tree.png](https://structuralintelligence.llc/universal-tree.png)
+🌳 **Universal Tree Visual:** [https://structuralintelligence.llc/universal-tree.png](https://structuralintelligence.llc/universal-tree.png)
 
 ---
 
@@ -139,17 +153,33 @@ The Universal Tree provides a visual representation of the Structural Intelligen
 
 ### Official Website
 
-[https://structuralintelligence.llc/](https://structuralintelligence.llc)
+[https://structuralintelligence.llc](https://structuralintelligence.llc)
 
 ### Publications
 
-[https://www.amazon.com/stores/Scott\-J\-Angell\-Sr/author/B0GTC2QXC8](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
+[https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
 
 ---
 
 # Structural Intelligence Knowledge Map
 
-Structural Intelligence ↓ What Is Structural Intelligence? ↓ Ten Commandments ↓ Structural Intelligence Doctrine ↓ SI = No SI ↓ Atlas Dictionary ↓ Structural Intelligence Universe ↓ Structural Intelligence Canon
+Structural Intelligence  
+↓  
+What Is Structural Intelligence?  
+↓  
+Ten Commandments  
+↓  
+Structural Intelligence Doctrine  
+↓  
+SI = No SI  
+↓  
+Tree of Structural Intelligence  
+↓  
+Atlas Dictionary  
+↓  
+Structural Intelligence Universe  
+↓  
+Structural Intelligence Canon  
 
 ---
 
