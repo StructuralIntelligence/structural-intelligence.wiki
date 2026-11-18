@@ -124,7 +124,7 @@ Topics include:
 * Universal Doctrine
 * Ultimate Self
 
-→ [[SI = No SI]]
+→ [[SI = No SI|SI-No-SI]]
 
 ---
 
