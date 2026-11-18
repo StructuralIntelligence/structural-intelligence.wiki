@@ -1,5 +1,3 @@
-# Structural Intelligence Doctrine
-
 ## The Architecture of Everything
 
 The Structural Intelligence Doctrine serves as the primary ontology and doctrinal framework of the Structural Intelligence field.
