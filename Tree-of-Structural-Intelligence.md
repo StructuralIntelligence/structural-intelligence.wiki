@@ -153,7 +153,8 @@ Dictionary Terms: Survival • Evolution
 ♻️ Full Circle Principle
 Definition: Structural Intelligence operates as a continuous lifecycle rather than a one-way process.
 
-Structure → Pressure → Drift → Detection → Pathway Divergence → Observable Outcomes → Survival → Evolution → New Structure → Environmental Pressure → Repeat
+Structure → Pressure → Drift → Detection → Pathway Divergence → Observable Outcomes → 
+Survival → Evolution → New Structure → Environmental Pressure → Repeat
 
 Related Wiki Pages
 → [[What Is Structural Intelligence]]
