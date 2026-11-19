@@ -1,3 +1,6 @@
+<p align="center">
+  <img width="195" height="130" alt="menubar2" src="https://github.com/user-attachments/assets/3c025bee-3121-4632-aa7b-575073c26280" />
+</p>
 ## Universal Definition
 
 Structural Intelligence is the active capacity to identify, understand, create, analyze, strengthen, stabilize, preserve, adapt, and evolve structures across time, conditions, and scale.
