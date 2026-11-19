@@ -21,6 +21,9 @@ structural principles, pathways, and outcomes.
 * 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
 * 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
 
-<img width="384" height="256" alt="badge" src="https://github.com/user-attachments/assets/36b1fb1b-9eb7-4ad8-8089-6f46f998268b" />
+<p align="center">
+  <img width="384" height="256" alt="badge" src="https://github.com/user-attachments/assets/36b1fb1b-9eb7-4ad8-8089-6f46f998268b" />
+</p>
+
 ## Division Navigation
 
