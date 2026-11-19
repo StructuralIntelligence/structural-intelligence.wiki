@@ -1,4 +1,4 @@
-Structural Intelligence Divisions
+# Structural Intelligence Divisions
 
 ## Overview
 
@@ -302,4 +302,5 @@ It illustrates:
 
 ---
 
+© 2026 Structural Intelligence LLC — Zenith Division
 © 2026 Structural Intelligence LLC — Zenith Division
