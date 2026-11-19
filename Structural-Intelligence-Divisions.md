@@ -1,158 +1,305 @@
-This is much stronger.
+Structural Intelligence Divisions
 
-The biggest improvement is that the page has moved from:
+## Overview
 
-Division Name
+Structural Intelligence operates through specialized divisions organized within the Structural Intelligence Universe.
+
+Each division focuses on a unique structural domain while remaining connected to the core doctrine, principles, dictionary, universe, and canon.
+
+---
+
+## Division Architecture
+
+Structural Intelligence
+
 ↓
-Description
 
+Divisions
 
-to:
-
-Division
 ↓
-Focus Areas
+
+Domains
+
 ↓
-Publications / Frameworks
+
+Artifacts
+
 ↓
-Purpose
 
+Protocols
 
-which helps visitors understand why the divisions exist.
-
-A few observations:
-
-✅ Keep
-
-The addition of:
-
-Sentinel Publications
-Atlas Publications
-Rare Air Frameworks
-CrownShield Frameworks
-Academy Programs
-
-
-was absolutely the right move.
-
-It connects doctrine to actual outputs.
-
-✅ Keep
-Tree of Structural Intelligence
 ↓
-Atlas Dictionary
-↓
-Structural Intelligence Universe
-↓
-Structural Intelligence Canon
 
+AI Engines
 
-The hierarchy now matches the newer framework.
+---
 
-✅ Keep
-The domain may change.
-The application may change.
-The doctrine remains.
-The structure remains.
-The principles remain.
+## Current Divisions
 
+### Sentinel Division
+* **Focus Areas:**
+  * Safety
+  * Preparedness
+  * Continuity
+  * Risk Reduction
+  * Emergency Planning
+* **Publications:**
+  * Sentinel Safety Manuals
+  * Sentinel Preparedness Guides
+  * Sentinel Checklists
+  * Sentinel Toolkits
 
-That is one of the strongest sections on the page.
+Sentinel develops safety manuals, preparedness systems, checklists, toolkits, and continuity frameworks.
 
-⚠️ Fix Immediately
+---
 
-At the very top you have this broken mess:
+### Atlas Division
+* **Focus Areas:**
+  * Publishing
+  * Dictionaries
+  * Books
+  * Educational Content
+  * Knowledge Preservation
+* **Publications:**
+  * Atlas Dictionary Series
+  * Structural Intelligence Doctrine
+  * SI = No SI
+  * Educational Reference Works
 
-https://structuralintelligence.llc/sentinel-menuhttps://structuralintelligence.llc/sentinel-overviewhttps://structuralintelligence.llc/atlas-library...
+Atlas serves as the publishing and language-preservation division of Structural Intelligence.
 
+---
 
-That is a copy/paste error.
+### Rare Air Division
+* **Focus Areas:**
+  * Leadership
+  * Identity
+  * Human Development
+  * Decision Architecture
+* **Publications & Frameworks:**
+  * Leadership & Clarity Guides
+  * Personal Development & Identity Frameworks
 
-Those URLs got concatenated into one giant invalid link.
+Rare Air focuses on leadership systems and personal growth through Structural Intelligence principles.
 
-Instead create a simple section:
+---
 
-## Division Overview Pages
+### CrownShield Division
+* **Focus Areas:**
+  * Government
+  * Governance
+  * National Continuity
+  * Public Systems
+* **Publications & Frameworks:**
+  * Governance Frameworks
+  * Institutional & National Continuity Systems
 
-* Sentinel Overview
-* Atlas Overview
-* Atlas Library
-* Rare Air Overview
-* CrownShield Overview
-* Engineering Standards Overview
-* Zenith Overview
-* Cadence Overview
+CrownShield develops governance frameworks, continuity architecture, and public-sector structural systems.
 
+---
 
-with proper individual links.
+### Engineering Standards Division
+* **Focus Areas:**
+  * Engineering & Manufacturing Standards
+  * Engineered Products & Materials
+  * Fabrication & Structural Verification
+  * SI Approval Seal
+* **Publications & Frameworks:**
+  * Engineering Standards Protocols
+  * Structural Verification & Compliance Benchmarks
 
-⚠️ Add Division Navigation
+Engineering Standards governs manufacturing, engineered products, materials, fabrication, and structural approval benchmarks.
 
-I would add directly after "Current Divisions":
+---
+
+### Cadence Division
+* **Focus Areas:**
+  * Rhythm, Timing & Pace Architecture
+  * Operational Flow & Execution Cycles
+  * Sustainable Momentum
+* **Publications & Frameworks:**
+  * Cadence & Life-Beat Frameworks
+  * Timing & Execution Protocols
+
+Cadence focuses on rhythm, pacing, and structural timing across human and operational systems.
+
+---
+
+### Structural Intelligence Academy
+* **Focus Areas:**
+  * Education
+  * Training
+  * Curriculum Development
+  * Certification
+* **Programs & Materials:**
+  * Structured Learning Pathways
+  * Practitioner Training & Certification Curriculum
+
+The Academy provides structured learning pathways and professional development programs.
+
+---
+
+### Zenith Division
+* **Focus Areas:**
+  * Universal Structure
+  * Ontology
+  * Structural Architecture
+  * Advanced Doctrine
+* **Scope:**
+  * Canonical Framework & Universe Model
+  * Advanced Structural Doctrine
+
+Zenith represents the highest-order interpretive and architectural division within the Structural Intelligence framework.
+
+---
 
 ## Division Navigation
 
-* 🌩 Sentinel Overview
-* 📚 Atlas Overview
-* 📖 Atlas Library
-* 🚀 Rare Air Overview
-* 🛡 CrownShield Overview
-* ⚙ Engineering Standards Overview
-* 🌌 Zenith Overview
-* 🎵 Cadence Overview
+* 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
+* 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
+* 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
+* 📖 [Atlas Library](https://structuralintelligence.llc/atlas-library)
+* 🚀 [Rare Air Overview](https://structuralintelligence.llc/rareair-overview)
+* 🛡 [CrownShield Overview](https://structuralintelligence.llc/crownshield-overview)
+* ⚙ [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
+* 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
+* 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
 
+---
 
-This is the perfect page for those links.
+## Division Principles
 
-⚠️ Industry Standards
+All divisions share:
 
-You mention:
+* Common Doctrine
+* Common Terminology
+* Common Structural Principles
+* Common Canon
+* Common Universe Architecture
 
-Industry Standards Division
+The domain may change.
 
+The application may change.
 
-elsewhere in the doctrine.
+The doctrine remains.
 
-But it isn't listed as a current division here.
+The structure remains.
 
-You should decide whether it is:
+The principles remain.
 
-Current Division
+---
 
+## Relationship to the Structural Intelligence Universe
 
-or
+The Structural Intelligence Universe functions as the container for all divisions.
 
-Future Division
+Each division operates as a galaxy within the larger universe architecture.
 
+---
 
-and keep it consistent everywhere.
+## Relationship to Doctrine
 
-Right now:
+The Doctrine defines how divisions operate.
 
-Doctrine says it exists.
-Divisions page does not.
-Overall
+The Divisions page identifies where those operations occur.
 
-If I were scoring it:
+---
 
-Before: 7/10
+## Future Expansion
 
-Now: 9.5/10
+New divisions may be created wherever structure exists.
 
+Potential future examples include:
 
-The only real problem I see now is the broken mega-link at the top and making sure the division list matches the doctrine (especially Engineering Standards).
+* Health Division
+* Finance Division
+* Maritime Division
+* Technology Division
+* Psychology Division
+* Environmental Division
+* Future Structural Domains
 
-Otherwise this page now feels like a proper hub that ties together:
+---
 
-Doctrine
+## Position Within the Framework
+
+Structural Intelligence
+
 ↓
-Divisions
-↓
-Publications
-↓
-Frameworks
-↓
-Applications
 
+What Is Structural Intelligence?
 
-which is exactly what a Divisions page should do.
+↓
+
+Ten Commandments
+
+↓
+
+Structural Intelligence Doctrine
+
+↓
+
+Structural Intelligence Divisions
+
+↓
+
+Tree of Structural Intelligence
+
+↓
+
+Atlas Dictionary
+
+↓
+
+Structural Intelligence Universe
+
+↓
+
+Structural Intelligence Canon
+
+---
+
+## Related Pages
+
+* [[What-Is-Structural-Intelligence]]
+* [[Ten-Commandments-of-Structural-Intelligence]]
+* [[Structural-Intelligence-Doctrine]]
+* [[SI = No SI|SI-No-SI]]
+* [[Tree-of-Structural-Intelligence]]
+* [[Atlas-Dictionary-of-Structural-Intelligence]]
+* [[Structural-Intelligence-Universe]]
+* [[Structural-Intelligence-Canon]]
+
+---
+
+## Visual Architecture
+
+🌳 **Tree of Structural Intelligence**
+
+The Tree of Structural Intelligence serves as the canonical visual map of the Structural Intelligence framework.
+
+It illustrates:
+
+* Root System
+* Structural Intelligence (SI)
+* Core Rings
+* Structural Drift
+* Structural Intelligence Paradox
+* Preservation-Oriented SI
+* Extraction-Oriented SI
+* Observable Outcomes
+* Survival & Evolution
+* Full Circle Principle
+
+→ [[Tree-of-Structural-Intelligence]]
+
+---
+
+## Official Resources
+
+* **Website:** [https://structuralintelligence.llc](https://structuralintelligence.llc)
+* **Publications:** [https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
+
+---
+
+© 2026 Structural Intelligence LLC — Zenith Division
