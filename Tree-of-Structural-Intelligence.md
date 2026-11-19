@@ -88,8 +88,8 @@ Dictionary Terms: Supreme Super Intelligence (SSI)
 • Order 
 • Pattern 
 • Relationship
- • Hierarchy
- • Natural Law
+• Hierarchy
+• Natural Law
 
 🌳 Trunk (Structural Intelligence)
 Definition: The central capacity to identify, analyze, strengthen, preserve, adapt, and evolve structures.
@@ -142,7 +142,7 @@ Key Mechanics: Drift Exploitation
 • Vulnerability Use 
 • Structural Consumption 
 • Resource Extraction
- • Advantage Acquisition
+• Advantage Acquisition
 
 Observable Outcomes: Strategic Advantage 
 • Compliance 
