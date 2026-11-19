@@ -83,7 +83,13 @@ How to Read the Tree
 🌱 Root System (Foundation)
 Definition: The foundational principles from which all structures emerge.
 
-Dictionary Terms: Supreme Super Intelligence (SSI) • Structure • Order • Pattern • Relationship • Hierarchy • Natural Law
+Dictionary Terms: Supreme Super Intelligence (SSI) 
+• Structure 
+• Order 
+• Pattern 
+• Relationship
+ • Hierarchy
+ • Natural Law
 
 🌳 Trunk (Structural Intelligence)
 Definition: The central capacity to identify, analyze, strengthen, preserve, adapt, and evolve structures.
