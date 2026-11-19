@@ -1,4 +1,6 @@
-# The Tree of Structural Intelligence
+<p align="center">
+  <img width="438" height="700" alt="universal-tree" src="https://github.com/user-attachments/assets/880912a4-5c36-4a39-94b0-e87a8de96ee1" />
+</p>
 
 The **Atlas Dictionary** defines the canonical language of Structural Intelligence; the **Tree of Structural Intelligence** is its visual map—showing how foundational principles grow into structural analysis, record drift across core rings, fork at the Structural Intelligence Paradox, and produce observable outcomes that determine survival and evolution.
 
