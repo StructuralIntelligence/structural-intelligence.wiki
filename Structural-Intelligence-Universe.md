@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="438" height="700" alt="universal-tree" src="https://github.com/user-attachments/assets/880912a4-5c36-4a39-94b0-e87a8de96ee1" />
+  <img width="131" height="197" alt="civilization-scale-architecture" src="https://github.com/user-attachments/assets/11765fee-5bf1-4af0-8025-886caa51c927" />
 </p>
 # Structural Intelligence Universe
 
