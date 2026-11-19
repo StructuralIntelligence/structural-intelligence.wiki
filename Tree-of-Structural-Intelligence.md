@@ -112,7 +112,8 @@ Ring 6: Continued Growth
 Dictionary Terms: Drift • Adaptation
 
 🔀 The Fork (Pathway Divergence)
-Definition: The point where identical structural knowledge can follow different pathways depending on the objective of the operator.
+Definition: The point where identical structural knowledge can follow different pathways
+ depending on the objective of the operator.
 
 Dictionary Term: Structural Intelligence Paradox
 
@@ -128,11 +129,21 @@ Observable Outcomes: Stability • Adaptation • Resilience • Sustainability 
 Dictionary Term: Preservation-Oriented Structural Intelligence (POSI)
 
 🌿 Right Branch (Extraction Pathway)
-Definition: The application of Structural Intelligence to identify vulnerabilities and extract value, influence, resources, or advantage.
+Definition: The application of Structural Intelligence to identify vulnerabilities and extract value,
+ influence, resources, or advantage.
 
-Key Mechanics: Drift Exploitation • Vulnerability Use • Structural Consumption • Resource Extraction • Advantage Acquisition
+Key Mechanics: Drift Exploitation 
+• Vulnerability Use 
+• Structural Consumption 
+• Resource Extraction
+ • Advantage Acquisition
 
-Observable Outcomes: Strategic Advantage • Compliance • Influence • Control • Resource Gain • Dependency
+Observable Outcomes: Strategic Advantage 
+• Compliance 
+• Influence 
+• Control 
+• Resource Gain 
+• Dependency
 
 Dictionary Term: Extraction-Oriented Structural Intelligence (EOSI)
 
@@ -148,7 +159,8 @@ Dependency indicates extraction dynamics.
 ☁️ Canopy (Highest-Order Outcomes)
 Survival: The continued existence of a structure despite pressure and change.
 
-Evolution: Long-term structural refinement through repeated cycles of pressure, adaptation, and survival.
+Evolution: Long-term structural refinement through repeated cycles of pressure,
+ adaptation, and survival.
 
 Dictionary Terms: Survival • Evolution
 
