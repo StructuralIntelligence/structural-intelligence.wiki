@@ -1,4 +1,5 @@
-  <img width="131" height="197" alt="civilization-scale-architecture" src="https://github.com/user-attachments/assets/11765fee-5bf1-4af0-8025-886caa51c927" />
+ <p align="center">
+  <img width="195" height="130" alt="menubar2" src="https://github.com/user-attachments/assets/3c025bee-3121-4632-aa7b-575073c26280" />
 </p>
 
 The Architecture of Everything
