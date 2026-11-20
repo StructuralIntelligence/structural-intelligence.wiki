@@ -115,38 +115,29 @@ objective of the operator.
 Dictionary Term: Structural Intelligence Paradox
 
 Same Structure, Three Pathways
+
 1. Example: A Tree
-
 🟢 Preservation SI (Maintain): Treat disease, reinforce root health, and improve irrigation to keep the tree alive.
-
 🟡 Transformation SI (Renew): Prune diseased limbs and remove hazardous branches—sacrificing a local part to save 
 the whole tree.
-
 🔴 Exploitation SI (Consume): Cut the tree down solely for immediate timber profit with no regard for its survival.
 
 2. Example: A Building
-
 🟢 Preservation SI (Maintain): Repair cracks, reinforce load-bearing supports, and extend the building's service life.
-
 🟡 Transformation SI (Renew): Demolish unsafe sections or clear a condemned structure to protect the surrounding 
 city block and make room for new growth.
-
 🔴 Exploitation SI (Consume): Strip valuable copper, materials, and equity while letting the building collapse.
 
 3. Example: A Human System
-
 🟢 Preservation SI (Maintain): Therapy, education, and rehabilitation to strengthen health and stability.
-
 🟡 Transformation SI (Renew): Surgery, major life restructuring, or replacing a failing department to save the 
 whole person or company.
-
 🔴 Exploitation SI (Consume): Psychological manipulation, coercion, and creating dependency for personal 
 control or gain.
 
 🟢 Left Branch (Preservation Pathway)
 Definition: The application of Structural Intelligence to protect, stabilize, and maintain an existing
  structure by reducing drift and improving long-term viability.
-
 Common Objective: Preserve the existing structure while minimizing drift and extending continuity.
 
 Key Mechanics:
@@ -166,7 +157,12 @@ Example Applications:
 10.Counseling and therapy designed to improve family stability and resilience.
 
 Observable Outcomes (Fruit):
-Stability • Adaptation • Resilience • Sustainability • Continuity • Endurance
+Stability 
+• Adaptation 
+• Resilience 
+• Sustainability 
+• Continuity 
+• Endurance
 
 Dictionary Term: Preservation-Oriented Structural Intelligence (POSI)
 
@@ -209,7 +205,11 @@ Definition: The application of Structural Intelligence to identify vulnerabiliti
 Common Objective: Leverage vulnerabilities to generate advantage, influence, control, or resource acquisition.
 
 Key Mechanics:
-Drift Exploitation • Vulnerability Use • Structural Consumption • Predatory Extraction • Advantage Acquisition
+Drift Exploitation 
+• Vulnerability Use 
+• Structural Consumption 
+• Predatory Extraction 
+• Advantage Acquisition
 
 Example Applications:
 
@@ -254,16 +254,12 @@ Plaintext
 Structure → Pressure → Drift → Detection → Pathway Divergence (Preserve / Transform / Exploit) → 
 Observable Outcomes (Fruit / Seeds) → Survival & Evolution → New Structure → Environmental Pressure → Repeat
 Related Wiki Pages
+
 → [[What Is Structural Intelligence]]
-
 → [[Ten Commandments of Structural Intelligence]]
-
 → [[Structural Intelligence Doctrine]]
-
 → [[Atlas Dictionary of Structural Intelligence]]
-
 → [[Structural Intelligence Universe]]
-
 → [[Structural Intelligence Canon]]
 
 © 2026 Structural Intelligence LLC — Zenith Division
