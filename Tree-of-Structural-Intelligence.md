@@ -1,3 +1,6 @@
+<p align="center">
+  <img width="195" height="130" alt="menubar2" src="https://github.com/user-attachments/assets/3c025bee-3121-4632-aa7b-575073c26280" />
+</p>
 The **Atlas Dictionary** defines the canonical language of Structural Intelligence; the **Tree of Structural Intelligence** is its visual map—showing how foundational principles grow into structural analysis, record drift across core rings, fork at the Structural Intelligence Paradox into three distinct pathways, and produce observable outcomes and regenerative seeds that determine survival, renewal, and evolution.
 
 > **Core Doctrine Principle:** The same structural knowledge can be used to preserve a structure, transform a structure, or exploit a structure. The knowledge remains constant. The objective determines the pathway.
