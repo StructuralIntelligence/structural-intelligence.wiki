@@ -1,5 +1,6 @@
   <img width="131" height="197" alt="civilization-scale-architecture" src="https://github.com/user-attachments/assets/11765fee-5bf1-4af0-8025-886caa51c927" />
 </p>
+
 The Architecture of Everything
 
 The Structural Intelligence Doctrine serves as the primary ontology and doctrinal framework of the Structural Intelligence field.
