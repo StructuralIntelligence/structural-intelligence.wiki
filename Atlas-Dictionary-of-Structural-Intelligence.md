@@ -2,6 +2,8 @@
   <img width="25%" alt="High Resolution Atlas Dictionary Cov" src="https://github.com/user-attachments/assets/5173174a-053d-4901-96f5-19fcf91565e3" />
 </p>
 
+# Atlas Dictionary of Structural Intelligence
+
 ## The Language of Structure
 
 The **Atlas Dictionary of Structural Intelligence** serves as the official lexicon of the Structural Intelligence field. It is the first recipient of the Structural Intelligence Excellence Seal and **Book 1** in the Atlas Signature 200-Series.
@@ -15,7 +17,7 @@ It establishes the terminology, definitions, and conceptual language used throug
 The Atlas Dictionary exists to:
 * Establish canonical definitions of the Structural Intelligence discipline
 * Create a common language across divisions and reduce ambiguity
-* Map complex systems directly through the Tree of Structural Intelligence & Circular Model
+* Map complex systems directly through the Trees of Structural Intelligence & Circular Model
 * Support doctrine, education, and training with a stable linguistic foundation
 * Preserve Structural Intelligence terminology across future publications and 30 global languages
 
@@ -31,7 +33,7 @@ The conventional English meaning of a term.
 ### Structural Intelligence Definition
 The operational, architectural, or doctrinal meaning of that same term within the Structural Intelligence framework.
 
-This dual-definition architecture allows terminology to operate within both conventional language and Structural Intelligence language simultaneously. Major entries also connect to the Tree of Structural Intelligence anatomy.
+This dual-definition architecture allows terminology to operate within both conventional language and Structural Intelligence language simultaneously. Major entries also connect to the Trees of Structural Intelligence anatomy.
 
 ---
 
@@ -59,13 +61,17 @@ Structural Intelligence Canon
 
 ---
 
-## The Language Layer & Tree Relationship
+## The Language Layer & Trees Relationship
 
 The Doctrine establishes the framework.  
-The Tree of Structural Intelligence visualizes how structures move through pressure, drift, pathway divergence, outcomes, and cycles.  
+**Tree #1: The SSI Tree of Origin** establishes where structure comes from, where visibility ends (**Structural Horizon** and **Structural Blindness**), how mechanics hold across scale (**Scale Invariance**), and how structures enter **Observation**.  
+**Tree #2: The Tree of Structural Intelligence** visualizes how structures move through pressure, drift, pathway divergence, outcomes, and cycles once observed.  
 The Atlas Dictionary defines the language.
 
-Together they provide the definitional, visual, and doctrinal foundation of the field.
+Together they provide the definitional, origin/visibility, operational visual, and doctrinal foundation of the field.
+
+🌱 **[Explore the SSI Tree of Origin (Tree #1)](tree-of-origin.md)**  
+🌳 **[Explore the Tree of Structural Intelligence (Tree #2)](tree-of-structural-intelligence.md)**
 
 ---
 
@@ -145,7 +151,7 @@ The Atlas Dictionary serves as the foundational lexicon of the Structural Intell
 
 1. **(SI)** The ability to understand, design, and improve the internal structure of systems.
 2. **(Operational Definition)** The active capability that identifies patterns, relationships, structural drift, weaknesses, instability, and failure points before system collapse occurs.
-3. **(Structural Intelligence Doctrine)** A pathway-neutral form of intelligence governed by the Structural Intelligence Paradox, capable of operating through either Preservation-Oriented Structural Intelligence or Extraction-Oriented Structural Intelligence.
+3. **(Structural Intelligence Doctrine)** A pathway-neutral form of intelligence governed by the Structural Intelligence Paradox, capable of operating through Preservation-Oriented Structural Intelligence, Transformation-Oriented Structural Intelligence, or Extraction-Oriented Structural Intelligence.
 4. **(Structural Intelligence Universe)** The architecture created by Super Intelligence (SSI) — the framework used to build matter, physics, time, the universe, and every structured system that exists.
 5. **(Structural Intelligence LLC)** The definitional authority of the field; the steward of the doctrine, ontology, universe model, and identity law.
 
@@ -159,10 +165,22 @@ The Atlas Dictionary serves as the foundational lexicon of the Structural Intell
 
 1. The application of Structural Intelligence to strengthen, stabilize, preserve, adapt, and evolve structures.
 2. The use of structural knowledge to increase resilience, sustainability, continuity, and long-term viability.
-3. **(Structural Intelligence Doctrine)** One of the two primary pathways of Structural Intelligence, focused on system longevity, health, and mutual survival rather than resource or value extraction.
+3. **(Structural Intelligence Doctrine)** A pathway of Structural Intelligence focused on system longevity, health, drift reduction, and mutual survival rather than value extraction.
 
 * **Usage:** Preservation-Oriented Structural Intelligence seeks structural longevity.
 * **Example:** “Preventive maintenance programs and ecological conservation are examples of Preservation-Oriented Structural Intelligence.”
+
+---
+
+### Transformation-Oriented Structural Intelligence
+*trans·for·ma·tion-or·i·ent·ed struc·tur·al in·tel·li·gence — noun (Abbreviation: TOSI)*
+
+1. The application of Structural Intelligence to carry out controlled deconstruction, strategic removal, component replacement, or architectural refactoring to protect or renew a larger system.
+2. The use of structural knowledge to produce regenerative reset and macro-preservation when a local structure or subsystem must change for the whole to endure.
+3. **(Structural Intelligence Doctrine)** The center-branch pathway in **Tree #2: The Tree of Structural Intelligence**, bridging preservation and systemic renewal through **Seeds** rather than static end-states alone.
+
+* **Usage:** Transformation-Oriented Structural Intelligence renews or protects the larger system through purposeful structural change.
+* **Example:** “Pruning diseased limbs or refactoring a legacy core architecture are examples of Transformation-Oriented Structural Intelligence.”
 
 ---
 
@@ -171,7 +189,7 @@ The Atlas Dictionary serves as the foundational lexicon of the Structural Intell
 
 1. The application of Structural Intelligence to identify and leverage vulnerabilities for the extraction of value, resources, compliance, status, influence, or strategic advantage.
 2. The use of structural knowledge to obtain benefit from a host structure regardless of its long-term health or sustainability.
-3. **(Structural Intelligence Doctrine)** One of the two primary pathways of Structural Intelligence in which structural weaknesses become mechanisms for gain, control, or asymmetric advantage.
+3. **(Structural Intelligence Doctrine)** A pathway of Structural Intelligence in which structural weaknesses or drift become mechanisms for unilateral gain, control, or asymmetric advantage.
 
 * **Usage:** Extraction-Oriented Structural Intelligence prioritizes extraction over system preservation.
 * **Example:** “The manipulator used Extraction-Oriented Structural Intelligence to identify psychological insecurities and gain compliance.”
@@ -181,12 +199,12 @@ The Atlas Dictionary serves as the foundational lexicon of the Structural Intell
 ### Structural Intelligence Paradox
 *struc·tur·al in·tel·li·gence par·a·dox — noun*
 
-1. The principle that the same structural knowledge required to preserve a system can also be used to extract value or exploit it.
-2. The dual-use nature of structural awareness, where identical observations may support either preservation or extraction depending upon the objective of the operator.
-3. **(Structural Intelligence Doctrine)** A foundational law governing the application of Structural Intelligence, explaining why identical structural analysis across engineering, medicine, psychology, or organizations may produce either protective or exploitative outcomes.
+1. The principle that the same structural knowledge required to preserve a system can also be used to transform or extract value from it.
+2. The dual-use and pathway-divergent nature of structural awareness, where identical observations may support preservation, transformation, or exploitation depending upon the objective of the operator.
+3. **(Structural Intelligence Doctrine)** A foundational law governing the application of Structural Intelligence, explaining why identical structural analysis across engineering, medicine, psychology, or organizations may produce different outcomes depending on intent.
 
-* **Usage:** The Structural Intelligence Paradox explains why identical structural analysis can produce either protective or exploitative outcomes.
-* **Example:** “Medical knowledge can heal disease or create targeted pathogens, demonstrating the Structural Intelligence Paradox.”
+* **Usage:** The Structural Intelligence Paradox explains why identical structural analysis can produce different outcomes depending on objective.
+* **Example:** “Identical structural diagnostics can guide preventive reinforcement, controlled refactoring, or targeted exploitation.”
 
 ---
 
@@ -258,14 +276,14 @@ The Atlas Dictionary serves as the foundational lexicon of the Structural Intell
 
 ## Related Pages
 
-* [[Tree-of-origin]]
-* [[What-Is-Structural-Intelligence]]
-* [[Ten-Commandments-of-Structural-Intelligence]]
-* [[Structural-Intelligence-Doctrine]]
-* [[SI = No SI|SI-No-SI]]
-* [[Tree-of-Structural-Intelligence]]
-* [[Structural-Intelligence-Universe]]
-* [[Structural-Intelligence-Canon]]
+* 🌱 [SSI Tree of Origin (Tree #1)](tree-of-origin.md)
+* 📘 [What Is Structural Intelligence?](what-is-structural-intelligence.md)
+* ⚖️ [Ten Commandments of Structural Intelligence](ten-commandments.md)
+* 📖 [Structural Intelligence Doctrine](structural-intelligence-doctrine.md)
+* 📗 [SI = No SI — Book 1](si-no-si-book-1.md)
+* 🌳 [Tree of Structural Intelligence (Tree #2)](tree-of-structural-intelligence.md)
+* 🌌 [Structural Intelligence Universe](structural-intelligence-universe.md)
+* 📜 [Structural Intelligence Canon](structural-intelligence-canon.md)
 
 ---
 
