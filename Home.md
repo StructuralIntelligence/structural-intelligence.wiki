@@ -65,9 +65,26 @@ The primary doctrine and ontology of the field.
 
 # Framework Architecture
 
-### 🌳 Tree of Structural Intelligence
+### 🌱 Tree #1: SSI Tree of Origin
 
-The canonical visual model of Structural Intelligence.
+The upstream gateway doctrine establishing where structure comes from, where visibility ends, and how a structure enters observation before analysis begins.
+
+Topics include:
+
+* Supreme Super Intelligence (SSI)
+* Existence & Natural Law
+* Structure & Structural Formations
+* Structural Horizon & Structural Blindness
+* Scale Invariance (Cross-Cutting Law)
+* Observation (Handoff to Tree #2)
+
+→ [[Tree of Origin|Tree-of-origin]]
+
+---
+
+### 🌳 Tree #2: Tree of Structural Intelligence
+
+The canonical operational visual model of Structural Intelligence once a structure enters observation and analysis.
 
 While the Atlas Dictionary defines the language of Structural Intelligence, the Tree illustrates how foundational principles emerge, experience pressure, record structural drift, diverge through the Structural Intelligence Paradox, and ultimately produce the observable outcomes that determine survival and evolution.
 
@@ -177,7 +194,9 @@ Structural Intelligence Doctrine
 ↓  
 SI = No SI  
 ↓  
-Tree of Structural Intelligence  
+SSI Tree of Origin (Tree #1)  
+↓  
+Tree of Structural Intelligence (Tree #2)  
 ↓  
 Atlas Dictionary  
 ↓  
@@ -197,7 +216,7 @@ Every mystery humanity faces is really just structure we haven't mapped yet:
 * a behavior we haven't modeled,
 * or a force we haven't contextualized.
 
-Structural Intelligence seeks to make those structures visible.
+Structural Intelligence seeks to make those structures visible across scale and horizon.
 
 Through structural analysis, hidden patterns, relationships, dependencies, and behaviors become understandable, allowing systems to be strengthened, adapted, stabilized, preserved, and evolved.
 
