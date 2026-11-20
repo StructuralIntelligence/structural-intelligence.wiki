@@ -154,15 +154,16 @@ Drift Reduction • Reinforcement • Stabilization • Adaptation • Sustainab
 
 Example Applications:
 
-Reinforcing a bridge before stress fractures lead to failure.
-
-Preventive maintenance on industrial equipment to extend operational life.
-
-Strengthening cybersecurity systems to prevent intrusion.
-
-Restoring a historic building while preserving its original architecture.
-
-Counseling and therapy designed to improve family stability and resilience.
+1. Reinforcing a bridge before stress fractures lead to failure.
+2. Preventive maintenance on industrial equipment to extend operational life.
+3. Strengthening cybersecurity systems to prevent intrusion.
+4. Restoring a historic building while preserving its original architecture.
+5. Counseling and therapy designed to improve family stability and resilience.
+6  Reinforcing a bridge before stress fractures lead to failure.
+7. Preventive maintenance on industrial equipment to extend operational life.
+8. Strengthening cybersecurity systems to prevent intrusion.
+9. Restoring a historic building while preserving its original architecture.
+10.Counseling and therapy designed to improve family stability and resilience.
 
 Observable Outcomes (Fruit):
 Stability • Adaptation • Resilience • Sustainability • Continuity • Endurance
@@ -185,15 +186,11 @@ Controlled Deconstruction
 
 Example Applications:
 
-Pruning a diseased branch to save a tree.
-
-Demolishing a condemned high-rise to protect a city block.
-
-Surgical removal of cancerous tissue to preserve the patient.
-
-Refactoring failing software architecture to sustain the platform.
-
-Replacing a failing organizational department to preserve the company.
+1. Pruning a diseased branch to save a tree.
+2. Demolishing a condemned high-rise to protect a city block.
+3. Surgical removal of cancerous tissue to preserve the patient.
+4. Refactoring failing software architecture to sustain the platform.
+5. Replacing a failing organizational department to preserve the company.
 
 Regenerative Outcomes (Seeds):
 Structural Reset 
@@ -216,18 +213,19 @@ Drift Exploitation • Vulnerability Use • Structural Consumption • Predator
 
 Example Applications:
 
-Manipulating psychological vulnerabilities for personal gain.
-
-Predatory lending practices designed around financial weakness.
-
-Exploiting software vulnerabilities for unauthorized access.
-
-Monopolistic strategies that weaken competitors for unilateral advantage.
-
-Political, social, or organizational manipulation that creates dependency and control.
+1. Manipulating psychological vulnerabilities for personal gain.
+2. Predatory lending practices designed around financial weakness.
+3. Exploiting software vulnerabilities for unauthorized access.
+4. Monopolistic strategies that weaken competitors for unilateral advantage.
+5. Political, social, or organizational manipulation that creates dependency and control.
 
 Observable Outcomes (Fruit):
-Strategic Advantage • Compliance • Influence • Control • Resource Gain • Dependency
+Strategic Advantage 
+• Compliance
+• Influence 
+• Control 
+• Resource Gain 
+• Dependency
 
 Dictionary Term: Exploitation-Oriented Structural Intelligence (EOSI)
 
