@@ -47,7 +47,9 @@ Structural Intelligence Doctrine
 ↓  
 SI = No SI  
 ↓  
-Tree of Structural Intelligence  
+SSI Tree of Origin (Tree #1)  
+↓  
+Tree of Structural Intelligence (Tree #2)  
 ↓  
 Atlas Dictionary  
 ↓  
@@ -99,6 +101,42 @@ The Atlas Dictionary serves as the foundational lexicon of the Structural Intell
 
 * **Usage:** Without Super Intelligence (SSI), there would be no Structural Intelligence (SI).
 * **Example:** “Super Intelligence is the origin of all structure — the source from which the universe was architected.”
+
+---
+
+### Structural Horizon
+*struc·tur·al ho·ri·zon — noun*
+
+1. **(Standard)** The outer limit or boundary of what can be seen, reached, or perceived from a given position.
+2. **(Structural Intelligence)** The boundary between observable and unobservable structure in any direction—origin, scale, distance, or future state—marking the extent to which an intelligence can perceive, model, or comprehend structural relationships from its current vantage point.
+3. **(Tree #1: SSI Tree of Origin)** The visibility boundary governing whether a structure can enter active observation prior to structural analysis; expands as tools, knowledge, and experience grow.
+
+* **Usage:** An intelligence can only apply Structural Intelligence to structures within its Structural Horizon.
+* **Example:** “Expanding diagnostic instrumentation pushed the team’s Structural Horizon outward so hidden drift became visible.”
+
+---
+
+### Structural Blindness
+*struc·tur·al blind·ness — noun*
+
+1. **(Standard)** A lack of awareness or inability to perceive underlying patterns or conditions.
+2. **(Structural Intelligence)** The inability to observe a structure, relationship, pattern, drift mechanism, or future state that lies beyond an observer’s current Structural Horizon.
+3. **(Tree #1: SSI Tree of Origin)** The condition responsible for **Visibility Failure**—where a structure exists across scale, yet remains unseen and unanalyzed because it has not entered the observer’s horizon.
+
+* **Usage:** Structural Blindness occurs before analytical failure when a structure never enters observation.
+* **Example:** “Structural Blindness prevented leadership from seeing the supply-chain dependency until disruption hit.”
+
+---
+
+### Scale Invariance
+*scale in·var·i·ance — noun*
+
+1. **(Standard)** A property in which features or behaviors remain consistent when measured across different scales or magnifications.
+2. **(Structural Intelligence)** The principle that fundamental structural mechanics—such as components, relationships, tension or forces, failure points, drift, and adaptation—remain recognizable across different scales within an observer’s horizon.
+3. **(Tree #1: SSI Tree of Origin)** A cross-cutting structural law spanning across levels and scales rather than sitting on a single step: *“Scale changes the size of the structure, not the existence of structure.”*
+
+* **Usage:** Scale Invariance connects structural mechanics across levels from micro to macro scales.
+* **Example:** “Whether examining tension in a shoelace or orbital dynamics in a galaxy, Scale Invariance holds that structural mechanics remain comparable across scale.”
 
 ---
 
@@ -220,6 +258,7 @@ The Atlas Dictionary serves as the foundational lexicon of the Structural Intell
 
 ## Related Pages
 
+* [[Tree-of-origin]]
 * [[What-Is-Structural-Intelligence]]
 * [[Ten-Commandments-of-Structural-Intelligence]]
 * [[Structural-Intelligence-Doctrine]]
