@@ -1,3 +1,4 @@
+ <p align="center">
   <img width="131" height="197" alt="civilization-scale-architecture" src="https://github.com/user-attachments/assets/11765fee-5bf1-4af0-8025-886caa51c927" />
 </p>
 
@@ -5,7 +6,7 @@
 
 ## Overview
 
-The **Structural Intelligence Universe** is the highest-level organizational framework within Structural Intelligence. While the Doctrine establishes the governing logic, the Tree of Structural Intelligence maps how structures move over time, and the Atlas Dictionary defines the shared vocabulary, the Universe provides the structural architecture that connects all divisions, domains, artifacts, protocols, AI engines, and observable outcomes into a single, cohesive ecosystem.
+The **Structural Intelligence Universe** is the highest-level organizational framework within Structural Intelligence. While the Doctrine establishes the governing logic, the Trees map how structures emerge, become visible, and move over time, and the Atlas Dictionary defines the shared vocabulary, the Universe provides the structural architecture that connects all divisions, domains, artifacts, protocols, AI engines, and observable outcomes into a single, cohesive ecosystem.
 
 Built on the principle that *if it contains structure, it belongs to and is derived from Structural Intelligence*, the Universe model ensures that every layer inherits structure from the layer above it while supporting continuous expansion and long-term continuity across generations.
 
@@ -41,14 +42,15 @@ Observable Outcomes
 
 ---
 
-## Relationship to the Tree of Structural Intelligence
+## Relationship to the Trees of Structural Intelligence
 
-The Tree of Structural Intelligence serves as the operational map of the Structural Intelligence Universe.
+**Tree #1: The SSI Tree of Origin** establishes where structure comes from, where visibility ends (**Structural Horizon** and **Structural Blindness**), how mechanics hold across scale (**Scale Invariance**), and how structures enter **Observation**. **Tree #2: The Tree of Structural Intelligence** serves as the operational map once a structure enters observation and analysis.
 
-While the Universe model explains how divisions, domains, artifacts, protocols, and AI engines are organized, the Tree explains how structures themselves emerge, experience pressure, drift, adapt, diverge through pathway selection, and produce observable outcomes that determine survival and evolution.
+While the Universe model explains how divisions, domains, artifacts, protocols, and AI engines are organized, the Trees explain how structures originate, cross visibility boundaries, experience pressure, drift, adapt, diverge through pathway selection, and produce observable outcomes that determine survival and evolution.
 
-Together, the Universe and the Tree provide the organizational and operational architecture of Structural Intelligence.
+Together, the Universe and the Trees provide the organizational, origin/visibility, and operational architecture of Structural Intelligence.
 
+→ [[Tree-of-origin]]  
 → [[Tree-of-Structural-Intelligence]]
 
 ---
@@ -118,7 +120,7 @@ Evolution
 
 New Structure
 
-This cycle is visualized within the Tree of Structural Intelligence and represents one of the foundational operating mechanics of the Structural Intelligence framework.
+This cycle is visualized within **Tree #2: The Tree of Structural Intelligence** (following entry via **Tree #1: The SSI Tree of Origin**) and represents one of the foundational operating mechanics of the Structural Intelligence framework.
 
 ---
 
@@ -170,7 +172,11 @@ SI = No SI
 
 ↓
 
-Tree of Structural Intelligence
+SSI Tree of Origin (Tree #1)
+
+↓
+
+Tree of Structural Intelligence (Tree #2)
 
 ↓
 
@@ -188,6 +194,7 @@ Structural Intelligence Canon
 
 ## Related Pages
 
+* [[Tree-of-origin]]
 * [[What-Is-Structural-Intelligence]]
 * [[Ten-Commandments-of-Structural-Intelligence]]
 * [[Structural-Intelligence-Doctrine]]
