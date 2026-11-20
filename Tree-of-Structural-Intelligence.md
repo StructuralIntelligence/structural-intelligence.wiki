@@ -92,11 +92,9 @@ Supreme Super Intelligence (SSI)
 ### 🌳 Trunk (Structural Intelligence)
 
 **Definition:** The central capacity to identify, analyze, strengthen, preserve, transform, and evolve structures.
-
 **Dictionary Term:** Structural Intelligence (SI)
 
 **Example:** Detecting hidden weaknesses in an organization before they create failure.
-
 ### 🪵 Core Rings (Historical Record)
 
 **Definition:** The recorded history of pressure, drift, adaptation, and stabilization experienced by a structure.
