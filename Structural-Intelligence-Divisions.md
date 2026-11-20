@@ -243,7 +243,11 @@ Structural Intelligence Divisions
 
 ↓
 
-Tree of Structural Intelligence
+SSI Tree of Origin (Tree #1)
+
+↓
+
+Tree of Structural Intelligence (Tree #2)
 
 ↓
 
@@ -261,6 +265,7 @@ Structural Intelligence Canon
 
 ## Related Pages
 
+* [[Tree-of-origin]]
 * [[What-Is-Structural-Intelligence]]
 * [[Ten-Commandments-of-Structural-Intelligence]]
 * [[Structural-Intelligence-Doctrine]]
@@ -274,9 +279,12 @@ Structural Intelligence Canon
 
 ## Visual Architecture
 
-🌳 **Tree of Structural Intelligence**
+🌱 **Tree #1: The SSI Tree of Origin**  
+Origin, visibility boundaries (**Structural Horizon** & **Structural Blindness**), **Scale Invariance**, and **Observation** handoff.  
+→ [[Tree-of-origin]]
 
-The Tree of Structural Intelligence serves as the canonical visual map of the Structural Intelligence framework.
+🌳 **Tree #2: The Tree of Structural Intelligence**  
+The canonical operational visual map of the Structural Intelligence framework once a structure enters observation.
 
 It illustrates:
 
@@ -285,8 +293,9 @@ It illustrates:
 * Core Rings
 * Structural Drift
 * Structural Intelligence Paradox
-* Preservation-Oriented SI
-* Extraction-Oriented SI
+* Preservation-Oriented SI (POSI)
+* Transformation-Oriented SI (TOSI)
+* Exploitation-Oriented SI (EOSI)
 * Observable Outcomes
 * Survival & Evolution
 * Full Circle Principle
@@ -302,5 +311,4 @@ It illustrates:
 
 ---
 
-© 2026 Structural Intelligence LLC — Zenith Division
 © 2026 Structural Intelligence LLC — Zenith Division
