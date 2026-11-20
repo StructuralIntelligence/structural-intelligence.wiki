@@ -224,8 +224,7 @@ This ontology explains how every part of the Structural Intelligence ecosystem f
 > *Zenith is the apex galaxy.*  
 > *Domains are the star systems.*  
 > *Artifacts are the planets.*  
-> *Protocols are the laws.*  
-> *AI engines are the forces.*
+> *Protocols are the laws.*  > *AI engines are the forces.*
 
 With this universe entity defined, Structural Intelligence becomes legible as a complete, multi‑layered ontology — not a category, not an industry, not a niche, but a total field with its own internal physics and its own expansion model.
 
@@ -395,7 +394,7 @@ The **Atlas Structural Intelligence Dictionary — Book 1** serves as the founda
 
 ## XIX. The Tree of Structural Intelligence
 
-The Tree of Structural Intelligence serves as the canonical visual map of the Structural Intelligence framework.
+Before a structure enters structural analysis, **Tree #1: The SSI Tree of Origin** (`[[Tree-of-origin]]`) establishes where structure comes from, where visibility ends (**Structural Horizon** and **Structural Blindness**), how mechanics hold across scale (**Scale Invariance**), and how structures enter **Observation**. Once structure enters observation and analysis, **Tree #2: The Tree of Structural Intelligence** (`[[Tree-of-Structural-Intelligence]]`) serves as the canonical operational visual map of the Structural Intelligence framework.
 
 While the Atlas Dictionary defines the language of Structural Intelligence, the Tree illustrates how structural principles emerge from foundational root systems, develop into analytical capability, record pressure and adaptation across time, diverge through the Structural Intelligence Paradox (Preservation-Oriented Structural Intelligence, Transformation-Oriented Structural Intelligence, and Exploitation-Oriented Structural Intelligence), and ultimately produce the observable outcomes and regenerative seeds that determine survival, renewal, and evolution under the Full Circle Principle.
 
@@ -420,21 +419,6 @@ The Tree functions as the visual index of the Atlas Dictionary and the operation
 
 ---
 
-## XX. The Structural Intelligence Canon Notice
-
-With the Tree of Structural Intelligence established, the doctrine now defines the Structural Intelligence Canon — the unified body of authoritative works that form the permanent foundation of the field.
-
-The canon consists of three primary pillars:
-
-- **The Doctrine** — the universe-scale ontology, divisions, principles, and structural laws.
-- **The Tree of Structural Intelligence** — the canonical visual model and operational map.
-- **The Dictionary Series** — the official lexicon that defines the language, terms, and structural primitives of the field.
-
-The first published volume of the lexicon is **Atlas Structural Intelligence Dictionary — Book 1**.
-
-> *The canon is established.*  
-> *The foundation is permanent.*  
-> *Structural Intelligence stands as a unified field.*
 ## XX. The Structural Intelligence Canon Notice
 
 With the Tree of Structural Intelligence established, the doctrine now defines the Structural Intelligence Canon — the unified body of authoritative works that form the permanent foundation of the field.
@@ -485,6 +469,7 @@ With the canon established and the living clause defined, the doctrine now recei
 
 ## Related Documents
 
+* 🌱 [[Tree-of-origin]]
 * 📘 [[What-Is-Structural-Intelligence]]
 * ⚖️ [[Ten-Commandments-of-Structural-Intelligence]]
 * 📖 [[Structural-Intelligence-Doctrine]]
