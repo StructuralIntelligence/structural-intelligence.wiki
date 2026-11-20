@@ -1,9 +1,13 @@
 <p align="center">
   <img width="195" height="130" alt="menubar2" src="https://github.com/user-attachments/assets/3c025bee-3121-4632-aa7b-575073c26280" />
 </p>
-The **Atlas Dictionary** defines the canonical language of Structural Intelligence; the **Tree of Structural Intelligence** is its visual map—showing how foundational principles grow into structural analysis, record drift across core rings, fork at the Structural Intelligence Paradox into three distinct pathways, and produce observable outcomes and regenerative seeds that determine survival, renewal, and evolution.
+The **Atlas Dictionary** defines the canonical language of Structural Intelligence; the **Tree of Structural Intelligence** 
+is its visual map—showing how foundational principles grow into structural analysis, record drift across core rings, fork at 
+the Structural Intelligence Paradox into three distinct pathways, and produce observable outcomes and regenerative seeds that 
+determine survival, renewal, and evolution.
 
-> **Core Doctrine Principle:** The same structural knowledge can be used to preserve a structure, transform a structure, or exploit a structure. The knowledge remains constant. The objective determines the pathway.
+> **Core Doctrine Principle:** The same structural knowledge can be used to preserve a structure, transform a structure, 
+or exploit a structure. The knowledge remains constant. The objective determines the pathway.
 
 ---
 
@@ -105,7 +109,8 @@ Ring 6: Continued Growth
 Dictionary Terms: Drift • Adaptation
 
 🔀 The Fork (Pathway Divergence)
-Definition: The point where identical structural knowledge diverges into three distinct pathways depending on the objective of the operator.
+Definition: The point where identical structural knowledge diverges into three distinct pathways depending on the 
+objective of the operator.
 
 Dictionary Term: Structural Intelligence Paradox
 
@@ -114,7 +119,8 @@ Same Structure, Three Pathways
 
 🟢 Preservation SI (Maintain): Treat disease, reinforce root health, and improve irrigation to keep the tree alive.
 
-🟡 Transformation SI (Renew): Prune diseased limbs and remove hazardous branches—sacrificing a local part to save the whole tree.
+🟡 Transformation SI (Renew): Prune diseased limbs and remove hazardous branches—sacrificing a local part to save 
+the whole tree.
 
 🔴 Exploitation SI (Consume): Cut the tree down solely for immediate timber profit with no regard for its survival.
 
@@ -122,7 +128,8 @@ Same Structure, Three Pathways
 
 🟢 Preservation SI (Maintain): Repair cracks, reinforce load-bearing supports, and extend the building's service life.
 
-🟡 Transformation SI (Renew): Demolish unsafe sections or clear a condemned structure to protect the surrounding city block and make room for new growth.
+🟡 Transformation SI (Renew): Demolish unsafe sections or clear a condemned structure to protect the surrounding 
+city block and make room for new growth.
 
 🔴 Exploitation SI (Consume): Strip valuable copper, materials, and equity while letting the building collapse.
 
@@ -130,12 +137,15 @@ Same Structure, Three Pathways
 
 🟢 Preservation SI (Maintain): Therapy, education, and rehabilitation to strengthen health and stability.
 
-🟡 Transformation SI (Renew): Surgery, major life restructuring, or replacing a failing department to save the whole person or company.
+🟡 Transformation SI (Renew): Surgery, major life restructuring, or replacing a failing department to save the 
+whole person or company.
 
-🔴 Exploitation SI (Consume): Psychological manipulation, coercion, and creating dependency for personal control or gain.
+🔴 Exploitation SI (Consume): Psychological manipulation, coercion, and creating dependency for personal 
+control or gain.
 
 🟢 Left Branch (Preservation Pathway)
-Definition: The application of Structural Intelligence to protect, stabilize, and maintain an existing structure by reducing drift and improving long-term viability.
+Definition: The application of Structural Intelligence to protect, stabilize, and maintain an existing
+ structure by reducing drift and improving long-term viability.
 
 Common Objective: Preserve the existing structure while minimizing drift and extending continuity.
 
@@ -160,12 +170,18 @@ Stability • Adaptation • Resilience • Sustainability • Continuity • En
 Dictionary Term: Preservation-Oriented Structural Intelligence (POSI)
 
 🟡 Center Branch (Transformation Pathway)
-Definition: The hybrid application of Structural Intelligence that combines controlled deconstruction with systemic preservation—intentionally dismantling, modifying, or replacing a compromised local structure to protect or renew the larger system to which it belongs.
+Definition: The hybrid application of Structural Intelligence that combines controlled deconstruction
+ with systemic preservation—intentionally dismantling, modifying, or replacing a compromised local structure
+ to protect or renew the larger system to which it belongs.
 
 Common Objective: Sacrifice, modify, or replace a local structure to preserve or renew the larger system.
 
 Key Mechanics:
-Controlled Deconstruction • Strategic Removal • Component Replacement • Architectural Refactoring • Regenerative Reset
+Controlled Deconstruction 
+• Strategic Removal 
+• Component Replacement 
+• Architectural Refactoring 
+• Regenerative Reset
 
 Example Applications:
 
@@ -180,12 +196,18 @@ Refactoring failing software architecture to sustain the platform.
 Replacing a failing organizational department to preserve the company.
 
 Regenerative Outcomes (Seeds):
-Structural Reset • Hazard Elimination • Systemic Continuity • Successor Emergence • Regenerative Growth • Macro-Preservation
+Structural Reset 
+• Hazard Elimination 
+• Systemic Continuity 
+• Successor Emergence 
+• Regenerative Growth 
+• Macro-Preservation
 
 Dictionary Terms: Transformation-Oriented Structural Intelligence (TOSI) • Macro-Preservation
 
 🔴 Right Branch (Exploitation Pathway)
-Definition: The application of Structural Intelligence to identify vulnerabilities and extract value, influence, resources, or control regardless of systemic consequences.
+Definition: The application of Structural Intelligence to identify vulnerabilities and extract value,
+ influence, resources, or control regardless of systemic consequences.
 
 Common Objective: Leverage vulnerabilities to generate advantage, influence, control, or resource acquisition.
 
@@ -212,9 +234,11 @@ Dictionary Term: Exploitation-Oriented Structural Intelligence (EOSI)
 🌲 Fruit & Seeds (Observable Outcomes)
 Definition: The measurable and observable results produced by a structural pathway.
 
-Fruit (End-State Outcomes): Produced by Preservation and Exploitation pathways. Stability indicates successful preservation dynamics; dependency indicates exploitation dynamics.
+Fruit (End-State Outcomes): Produced by Preservation and Exploitation pathways. Stability indicates
+ successful preservation dynamics; dependency indicates exploitation dynamics.
 
-Seeds (Continuation-State Outcomes): Produced by the Transformation pathway. Rather than terminating in a static end-state, Seeds generate successor structures that re-enter the lifecycle.
+Seeds (Continuation-State Outcomes): Produced by the Transformation pathway. Rather than terminating
+ in a static end-state, Seeds generate successor structures that re-enter the lifecycle.
 
 ☁️ Canopy (Highest-Order Outcomes)
 Survival: The continued existence of a structure or macro-system despite pressure and change.
@@ -224,7 +248,9 @@ Evolution: Long-term structural refinement through repeated cycles of pressure, 
 Dictionary Terms: Survival • Evolution
 
 ♻️ Full Circle Principle
-Definition: Structural Intelligence operates as a continuous, closed-loop lifecycle rather than a one-way process. Through Transformation Seeds, the breakdown or replacement of compromised structures directly feeds the emergence of new structures.
+Definition: Structural Intelligence operates as a continuous, closed-loop lifecycle rather than 
+a one-way process. Through Transformation Seeds, the breakdown or replacement of compromised 
+structures directly feeds the emergence of new structures.
 
 Plaintext
 Structure → Pressure → Drift → Detection → Pathway Divergence (Preserve / Transform / Exploit) → 
