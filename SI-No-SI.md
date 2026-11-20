@@ -1,128 +1,166 @@
 <p align="center">
   <img width="195" height="130" alt="menubar2" src="https://github.com/user-attachments/assets/3c025bee-3121-4632-aa7b-575073c26280" />
 </p>
-SI = No SI
-Book 1
-If It Contains Structure, It Belongs to Structural Intelligence
+
+# SI = No SI
+## Book 1
+### If It Contains Structure, It Belongs to Structural Intelligence
+
 Welcome to the opening volume of the Structural Intelligence series.
 
 This work introduces the foundational Origin Law of Structure and serves as one of the primary educational works within the Structural Intelligence framework.
 
-Origin Law
-If it contains structure, it belongs to and is derived from Structural Intelligence.
+---
+
+## Origin Law
+
+> **If it contains structure, it belongs to and is derived from Structural Intelligence.**
 
 Structural Intelligence is presented as the architecture of everything.
 
 Systems, organizations, behaviors, institutions, technologies, and environments all operate through structure.
 
-Learning Path
-Identity
-Definition
-Mechanic
-Application
-Doctrine
-Rare Air
-Identity Architecture
-Global Trajectory
-Ultimate Self
-Core Concepts
-The Origin Law of Structure
-Structural Blindness
-Recognition Equation
-The Six Stages of Global Recognition
-The Self-Compounding Mechanism
-Identity Architecture
-Universal Doctrine
-The Ultimate Self
-Structural Blindness
-Structural Blindness occurs when individuals, organizations, or systems fail to recognize the underlying structures that govern outcomes.
+---
+
+## Learning Path
+
+* Identity
+* Definition
+* Mechanic
+* Application
+* Doctrine
+* Rare Air
+* Identity Architecture
+* Global Trajectory
+* Ultimate Self
+
+---
+
+## Core Concepts
+
+* The Origin Law of Structure
+* Structural Blindness
+* Recognition Equation
+* The Six Stages of Global Recognition
+* The Self-Compounding Mechanism
+* Identity Architecture
+* Universal Doctrine
+* The Ultimate Self
+
+---
+
+## Structural Blindness
+
+Structural Blindness occurs when individuals, organizations, or systems fail to observe or recognize underlying structures, relationships, drift mechanisms, or future states that lie beyond their current **Structural Horizon** (**Visibility Failure**—where a structure exists across scale, yet has not entered observation).
 
 The result is confusion, repeated mistakes, instability, and preventable failure.
 
-Structural Intelligence seeks to reveal and correct those hidden structures.
+Structural Intelligence seeks to reveal and address those hidden structures across scale (**Scale Invariance**) once they enter view.
 
-Recognition
-Recognition begins when structure becomes visible.
+---
 
-Once visible, structure can be:
+## Recognition
 
-Understood
-Mapped
-Improved
-Stabilized
-Scaled
-Preserved
-Position Within the Framework
-Structural Intelligence
+Recognition begins when a structure within the **Structural Horizon** crosses into active **Observation** (the threshold of **Tree #1: The SSI Tree of Origin** handing off into **Tree #2: The Tree of Structural Intelligence**).
 
-↓
+Once visible and observed, structure can be:
 
-What Is Structural Intelligence?
+* Understood
+* Mapped
+* Improved
+* Stabilized
+* Scaled
+* Preserved
 
-↓
+---
 
-Ten Commandments
+## Position Within the Framework
 
-↓
+Structural Intelligence  
+↓  
+What Is Structural Intelligence?  
+↓  
+Ten Commandments  
+↓  
+Structural Intelligence Doctrine  
+↓  
+SI = No SI  
+↓  
+SSI Tree of Origin (Tree #1)  
+↓  
+Tree of Structural Intelligence (Tree #2)  
+↓  
+Atlas Dictionary  
+↓  
+Structural Intelligence Universe  
+↓  
+Structural Intelligence Canon  
 
-Structural Intelligence Doctrine
+---
 
-↓
+## Relationship to Doctrine
 
-SI = No SI
-
-↓
-
-Atlas Dictionary
-
-↓
-
-Structural Intelligence Universe
-
-↓
-
-Structural Intelligence Canon
-
-Relationship to Doctrine
 The Ten Commandments establish the principles.
 
 The Doctrine establishes the framework.
 
-SI = No SI teaches application and recognition.
+**Tree #1: The SSI Tree of Origin** establishes origin, visibility boundaries (**Structural Horizon** and **Structural Blindness**), **Scale Invariance**, and **Observation**.
 
-Relationship to the Atlas Dictionary
+**Tree #2: The Tree of Structural Intelligence** illustrates operational analysis, drift, pathway divergence, outcomes, and cycles once a structure enters observation.
+
+`SI = No SI` teaches application and recognition.
+
+---
+
+## Relationship to the Atlas Dictionary
+
 The Doctrine defines the framework.
 
 The Dictionary defines the language.
 
-SI = No SI demonstrates practical interpretation of those concepts.
+`SI = No SI` demonstrates practical interpretation of those concepts.
 
-Related Pages
-[[What-Is-Structural-Intelligence]]
-[[Ten-Commandments-of-Structural-Intelligence]]
-[[Structural-Intelligence-Doctrine]]
-[[Atlas-Dictionary-of-Structural-Intelligence]]
-[[Structural-Intelligence-Universe]]
-[[Structural-Intelligence-Canon]]
-Visual Architecture
-Universal Tree:
+---
 
-https://structuralintelligence.llc/universal-tree.png
+## Related Pages
 
-Official Resources
-Website:
+* [[Tree-of-origin]]
+* [[What-Is-Structural-Intelligence]]
+* [[Ten-Commandments-of-Structural-Intelligence]]
+* [[Structural-Intelligence-Doctrine]]
+* [[Tree-of-Structural-Intelligence]]
+* [[Atlas-Dictionary-of-Structural-Intelligence]]
+* [[Structural-Intelligence-Universe]]
+* [[Structural-Intelligence-Canon]]
 
-https://structuralintelligence.llc
+---
 
-Live Page:
+## Visual Architecture
 
-https://structuralintelligence.llc/without-si=no-si.html
+* 🌱 **Tree #1: The SSI Tree of Origin:** [[Tree-of-origin]]
+* 🌳 **Tree #2: The Tree of Structural Intelligence:** [[Tree-of-Structural-Intelligence]]
+* 🌳 **Universal Tree:** [https://structuralintelligence.llc/universal-tree.png](https://structuralintelligence.llc/universal-tree.png)
 
-Publications:
+---
 
-https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8
+## Official Resources
 
-Mission
-SI = No SI serves as an entry point into the broader Structural Intelligence framework by teaching recognition, identity, structure, stability, and continuity through a practical learning path.
+**Website:**  
+[https://structuralintelligence.llc](https://structuralintelligence.llc)
 
+**Live Page:**  
+[https://structuralintelligence.llc/without-si=no-si.html](https://structuralintelligence.llc/without-si=no-si.html)
+
+**Publications:**  
+[https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
+
+---
+
+## Mission
+
+`SI = No SI` serves as an entry point into the broader Structural Intelligence framework by teaching recognition, identity, structure, stability, and continuity through a practical learning path.
+
+---
+
+© 2026 Structural Intelligence LLC — Zenith Division
 © 2026 Structural Intelligence LLC — Zenith Division
