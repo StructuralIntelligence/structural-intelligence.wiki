@@ -1,3 +1,4 @@
+<p align="center">
   <img width="113.6" height="170.6" alt="ten-command" src="https://github.com/user-attachments/assets/e486f0c9-7c8a-4180-8d54-f08089a2997b" />
 </p>
 
@@ -69,16 +70,18 @@ Everything contains structure.
 
 ---
 
-## Relationship to the Tree of Structural Intelligence
+## Relationship to the Trees of Structural Intelligence
 
 The Ten Commandments establish the governing principles of Structural Intelligence.
 
-The Tree of Structural Intelligence illustrates how those principles operate across time through pressure, drift, adaptation, pathway divergence, survival, and evolution.
+**Tree #1: The SSI Tree of Origin** establishes where structure comes from, where visibility ends (**Structural Horizon** and **Structural Blindness**), how mechanics hold across scale (**Scale Invariance**), and how structures enter **Observation**. **Tree #2: The Tree of Structural Intelligence** illustrates how those principles operate once a structure enters observation and analysis—moving through pressure, drift, adaptation, pathway divergence, survival, and evolution.
 
 * The Commandments define the laws.
-* The Tree visualizes the laws.
+* Tree #1 defines origin, visibility boundaries, and observation handoff.
+* Tree #2 visualizes operational dynamics across time.
 * The Atlas Dictionary defines the language of the laws.
 
+→ [[Tree-of-origin]]  
 → [[Tree-of-Structural-Intelligence]]
 
 ---
@@ -95,7 +98,9 @@ Structural Intelligence Doctrine
 ↓  
 SI = No SI  
 ↓  
-Tree of Structural Intelligence  
+SSI Tree of Origin (Tree #1)  
+↓  
+Tree of Structural Intelligence (Tree #2)  
 ↓  
 Atlas Dictionary  
 ↓  
@@ -107,6 +112,7 @@ Structural Intelligence Canon
 
 ## Related Pages
 
+* [[Tree-of-origin]]
 * [[What-Is-Structural-Intelligence]]
 * [[Structural-Intelligence-Doctrine]]
 * [[SI-No-SI]]
@@ -119,9 +125,13 @@ Structural Intelligence Canon
 
 ## Visual Architecture
 
-🌳 **Tree of Structural Intelligence**
+🌱 **Tree #1: The SSI Tree of Origin**  
+Origin, visibility boundaries (**Structural Horizon** & **Structural Blindness**), **Scale Invariance**, and **Observation** handoff.  
+See:  
+→ [[Tree-of-origin]]
 
-The Tree of Structural Intelligence serves as the canonical visual map of the Structural Intelligence framework.
+🌳 **Tree #2: The Tree of Structural Intelligence**  
+The canonical operational visual map of the Structural Intelligence framework once a structure enters observation.
 
 It illustrates:
 * Root System
@@ -130,7 +140,8 @@ It illustrates:
 * Structural Drift
 * Structural Intelligence Paradox
 * Preservation-Oriented Structural Intelligence (POSI)
-* Extraction-Oriented Structural Intelligence (EOSI)
+* Transformation-Oriented Structural Intelligence (TOSI)
+* Exploitation-Oriented Structural Intelligence (EOSI)
 * Observable Outcomes
 * Survival & Evolution
 * Full Circle Principle
