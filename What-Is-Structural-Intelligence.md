@@ -1,6 +1,7 @@
 <p align="center">
   <img width="195" height="130" alt="menubar2" src="https://github.com/user-attachments/assets/3c025bee-3121-4632-aa7b-575073c26280" />
 </p>
+
 ## Universal Definition
 
 Structural Intelligence is the active capacity to identify, understand, create, analyze, strengthen, stabilize, preserve, adapt, and evolve structures across time, conditions, and scale.
@@ -34,6 +35,8 @@ Examples include:
 Some structures are visible.
 
 Some structures are invisible.
+
+Structures exist across scale whether or not they are observed—what can be seen is bounded by the **Structural Horizon**, while what lies beyond that boundary represents **Structural Blindness** prior to observation.
 
 All structures experience pressure, structural drift, adaptation, stabilization, and continuity.
 
@@ -77,11 +80,13 @@ Weak structures create:
 
 ---
 
-## The Tree of Structural Intelligence
+## Tree #1: The SSI Tree of Origin & Tree #2: The Tree of Structural Intelligence
 
-The Tree of Structural Intelligence serves as the visual map of the Structural Intelligence framework.
+**Tree #1: The SSI Tree of Origin** establishes where structure comes from, where visibility ends (**Structural Horizon** and **Structural Blindness**), and how a structure enters **Observation** across scale (**Scale Invariance**) before analysis begins.
 
-While the Atlas Dictionary defines the language of Structural Intelligence, the Tree illustrates how foundational principles emerge, experience pressure, record structural drift, diverge through the Structural Intelligence Paradox, and produce the observable outcomes that determine survival and evolution.
+→ [[Tree-of-origin]]
+
+**Tree #2: The Tree of Structural Intelligence** serves as the operational visual map once a structure enters observation and analysis. While the Atlas Dictionary defines the language of Structural Intelligence, the Tree illustrates how foundational principles emerge, experience pressure, record structural drift, diverge through the Structural Intelligence Paradox, and produce the observable outcomes that determine survival and evolution.
 
 Topics include:
 * Root System
@@ -110,7 +115,9 @@ Structural Intelligence Doctrine
 ↓  
 SI = No SI  
 ↓  
-Tree of Structural Intelligence  
+SSI Tree of Origin (Tree #1)  
+↓  
+Tree of Structural Intelligence (Tree #2)  
 ↓  
 Atlas Dictionary  
 ↓  
@@ -122,6 +129,7 @@ Structural Intelligence Canon
 
 ## Related Pages
 
+* [[Tree-of-origin]]
 * [[Ten-Commandments-of-Structural-Intelligence]]
 * [[Structural-Intelligence-Doctrine]]
 * [[Tree-of-Structural-Intelligence]]
@@ -133,10 +141,11 @@ Structural Intelligence Canon
 
 ## Visual Architecture
 
-🌳 **Tree of Structural Intelligence**
+🌱 **Tree #1: The SSI Tree of Origin** — Origin, visibility boundaries, and observation handoff.  
+See:  
+→ [[Tree-of-origin]]
 
-The canonical visual map of the Structural Intelligence framework.
-
+🌳 **Tree #2: The Tree of Structural Intelligence** — The canonical operational visual map of the Structural Intelligence framework.  
 See:  
 → [[Tree-of-Structural-Intelligence]]
 
