@@ -1,4 +1,4 @@
- <p align="center">
+ <p <p align="center">
   <img width="195" height="130" alt="menubar2" src="https://github.com/user-attachments/assets/3c025bee-3121-4632-aa7b-575073c26280" />
 </p>
 
@@ -226,7 +226,8 @@ This ontology explains how every part of the Structural Intelligence ecosystem f
 > *Zenith is the apex galaxy.*  
 > *Domains are the star systems.*  
 > *Artifacts are the planets.*  
-> *Protocols are the laws.*  > *AI engines are the forces.*
+> *Protocols are the laws.*  
+> *AI engines are the forces.*
 
 With this universe entity defined, Structural Intelligence becomes legible as a complete, multi‑layered ontology — not a category, not an industry, not a niche, but a total field with its own internal physics and its own expansion model.
 
@@ -396,7 +397,7 @@ The **Atlas Structural Intelligence Dictionary — Book 1** serves as the founda
 
 ## XIX. The Tree of Structural Intelligence
 
-Before a structure enters structural analysis, **Tree #1: The SSI Tree of Origin** (`[[Tree-of-origin]]`) establishes where structure comes from, where visibility ends (**Structural Horizon** and **Structural Blindness**), how mechanics hold across scale (**Scale Invariance**), and how structures enter **Observation**. Once structure enters observation and analysis, **Tree #2: The Tree of Structural Intelligence** (`[[Tree-of-Structural-Intelligence]]`) serves as the canonical operational visual map of the Structural Intelligence framework.
+Before a structure enters structural analysis, **Tree #1: The SSI Tree of Origin** (`[[Tree-of-origin]]`) establishes where structure comes from, where visibility ends (**Structural Horizon** and **Structural Blindness**), how mechanics hold across scale (**Scale Invariance**), and how structures enter **Observation**. Once structure enters observation and analysis, **Tree #2: The Tree of Structural Intelligence** (`[[Tree-of-Structural-Intelligence]]`) serves as the canonical operational visual map of the Structural Intelligence framework. Extending into real-world pressure and endurance, **Tree #3: The Tree of Structural Stability & Endurance** (`[[The-Tree-of-Structural-Stability-&-Endurance]]`) maps how environmental forces act across boundaries and load, where strain concentrates via **Stress Distribution** (`Compression Zones`, `Tension Zones`, `Neutral Zones`, `Drift Zones`, and `Weak Boundaries`), how structures fork between adaptation and failure (`Stability` or `Collapse`), how `New Conditions` loop back into `Environment`, and how domain subtrees connect to diagnostic assessments and specialized toolkits (`Subtree to Toolkit Pathway`).
 
 While the Atlas Dictionary defines the language of Structural Intelligence, the Tree illustrates how structural principles emerge from foundational root systems, develop into analytical capability, record pressure and adaptation across time, diverge through the Structural Intelligence Paradox (Preservation-Oriented Structural Intelligence, Transformation-Oriented Structural Intelligence, and Exploitation-Oriented Structural Intelligence), and ultimately produce the observable outcomes and regenerative seeds that determine survival, renewal, and evolution under the Full Circle Principle.
 
@@ -413,10 +414,10 @@ The Tree consists of:
 - **Survival and Evolution (Canopy)** — Long-term Continuity & Adaptation
 - **The Full Circle Principle** — The Continuous Closed-Loop Lifecycle of Structure
 
-The Tree functions as the visual index of the Atlas Dictionary and the operational map of Structural Intelligence doctrine.
+The Trees function as the visual index of the Atlas Dictionary and the origin/operational/endurance map of Structural Intelligence doctrine.
 
 > *The Atlas Dictionary defines the words.*  
-> *The Tree maps the architecture.*  
+> *The Trees map the architecture.*  
 > *Together they illustrate the field.*
 
 ---
@@ -476,6 +477,7 @@ With the canon established and the living clause defined, the doctrine now recei
 * ⚖️ [[Ten-Commandments-of-Structural-Intelligence]]
 * 📖 [[Structural-Intelligence-Doctrine]]
 * 🌳 [[Tree-of-Structural-Intelligence]]
+* 🛡️ [[The-Tree-of-Structural-Stability-&-Endurance]]
 * 📚 [[Atlas-Dictionary-of-Structural-Intelligence]]
 * 🌌 [[Structural-Intelligence-Universe]]
 * 🌐 <a href="https://structuralintelligence.llc" target="_blank" rel="noopener">https://structuralintelligence.llc</a>
