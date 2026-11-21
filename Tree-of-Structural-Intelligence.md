@@ -154,6 +154,7 @@ How to Read the Tree
 
 **Dictionary Terms:**
 SSI (Suprime Super Intelligence)
+SI (Structure Intelligence)
 • Structure 
 • Order 
 • Pattern 
