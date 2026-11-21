@@ -90,6 +90,8 @@ SSI Tree of Origin (Tree #1)
 ↓  
 Tree of Structural Intelligence (Tree #2)  
 ↓  
+Tree of Structural Stability & Endurance (Tree #3)  
+↓  
 Atlas Dictionary  
 ↓  
 Structural Intelligence Universe  
@@ -107,6 +109,8 @@ The Doctrine establishes the framework.
 **Tree #1: The SSI Tree of Origin** establishes origin, visibility boundaries (**Structural Horizon** and **Structural Blindness**), **Scale Invariance**, and **Observation**.
 
 **Tree #2: The Tree of Structural Intelligence** illustrates operational analysis, drift, pathway divergence, outcomes, and cycles once a structure enters observation.
+
+**Tree #3: The Tree of Structural Stability & Endurance** maps how environmental forces act across boundaries and load, where strain concentrates via **Stress Distribution** (`Compression Zones`, `Tension Zones`, `Neutral Zones`, `Drift Zones`, and `Weak Boundaries`), how structures fork between adaptation and failure (`Stability` or `Collapse`), how `New Conditions` loop back into `Environment`, and how domain subtrees connect to diagnostic assessments and toolkits (`Subtree to Toolkit Pathway`).
 
 `SI = No SI` teaches application and recognition.
 
@@ -129,6 +133,7 @@ The Dictionary defines the language.
 * [[Ten-Commandments-of-Structural-Intelligence]]
 * [[Structural-Intelligence-Doctrine]]
 * [[Tree-of-Structural-Intelligence]]
+* [[The-Tree-of-Structural-Stability-&-Endurance]]
 * [[Atlas-Dictionary-of-Structural-Intelligence]]
 * [[Structural-Intelligence-Universe]]
 * [[Structural-Intelligence-Canon]]
@@ -139,6 +144,7 @@ The Dictionary defines the language.
 
 * 🌱 **Tree #1: The SSI Tree of Origin:** [[Tree-of-origin]]
 * 🌳 **Tree #2: The Tree of Structural Intelligence:** [[Tree-of-Structural-Intelligence]]
+* 🛡️ **Tree #3: The Tree of Structural Stability & Endurance:** [[The-Tree-of-Structural-Stability-&-Endurance]]
 * 🌳 **Universal Tree:** [https://structuralintelligence.llc/universal-tree.png](https://structuralintelligence.llc/universal-tree.png)
 
 ---
