@@ -1,3 +1,4 @@
+<p align="center">
   <img width="113.6" height="170.6" alt="ten-command" src="https://github.com/user-attachments/assets/e486f0c9-7c8a-4180-8d54-f08089a2997b" />
 </p>
 
@@ -73,15 +74,17 @@ Everything contains structure.
 
 The Ten Commandments establish the governing principles of Structural Intelligence.
 
-**Tree #1: The SSI Tree of Origin** establishes where structure comes from, where visibility ends (**Structural Horizon** and **Structural Blindness**), how mechanics hold across scale (**Scale Invariance**), and how structures enter **Observation**. **Tree #2: The Tree of Structural Intelligence** illustrates how those principles operate once a structure enters observation and analysis—moving through pressure, drift, adaptation, pathway divergence, survival, and evolution.
+**Tree #1: The SSI Tree of Origin** establishes where structure comes from, where visibility ends (**Structural Horizon** and **Structural Blindness**), how mechanics hold across scale (**Scale Invariance**), and how structures enter **Observation**. **Tree #2: The Tree of Structural Intelligence** illustrates how those principles operate once a structure enters observation and analysis—moving through pressure, drift, adaptation, pathway divergence, survival, and evolution. **Tree #3: The Tree of Structural Stability & Endurance** maps how environmental forces act across boundaries and load, where strain concentrates across **Stress Distribution**, how structures fork into adaptation or failure (`Stability` or `Collapse`), how `New Conditions` loop back into `Environment`, and how domain subtrees connect to diagnostic assessments and toolkits.
 
 * The Commandments define the laws.
 * Tree #1 defines origin, visibility boundaries, and observation handoff.
 * Tree #2 visualizes operational dynamics across time.
+* Tree #3 maps environmental forces, stress distribution, adaptation vs. failure, recursive endurance loops, and toolkit pathways.
 * The Atlas Dictionary defines the language of the laws.
 
 → [[Tree-of-origin]]  
-→ [[Tree-of-Structural-Intelligence]]
+→ [[Tree-of-Structural-Intelligence]]  
+→ [[The-Tree-of-Structural-Stability-&-Endurance]]
 
 ---
 
@@ -101,6 +104,8 @@ SSI Tree of Origin (Tree #1)
 ↓  
 Tree of Structural Intelligence (Tree #2)  
 ↓  
+Tree of Structural Stability & Endurance (Tree #3)  
+↓  
 Atlas Dictionary  
 ↓  
 Structural Intelligence Universe  
@@ -116,6 +121,7 @@ Structural Intelligence Canon
 * [[Structural-Intelligence-Doctrine]]
 * [[SI-No-SI]]
 * [[Tree-of-Structural-Intelligence]]
+* [[The-Tree-of-Structural-Stability-&-Endurance]]
 * [[Atlas-Dictionary-of-Structural-Intelligence]]
 * [[Structural-Intelligence-Universe]]
 * [[Structural-Intelligence-Canon]]
@@ -147,6 +153,20 @@ It illustrates:
 
 See:  
 → [[Tree-of-Structural-Intelligence]]
+
+🛡️ **Tree #3: The Tree of Structural Stability & Endurance**  
+The endurance and stress-distribution model mapping how environmental forces act across boundaries and load and resolve into adaptation or failure.
+
+It illustrates:
+* Environment, Boundaries, Forces, Load & Stress
+* Stress Distribution (Compression Zones, Tension Zones, Neutral Zones, Drift Zones & Weak Boundaries)
+* Adaptation or Failure (The Endurance Fork)
+* Stability or Collapse
+* New Conditions → Environment (Recursive Endurance Loop)
+* Subtree to Toolkit Pathway (Domain Subtree → Environmental Forces → Stress Distribution → Diagnostic Assessment → SI Toolkit → Purchase)
+
+See:  
+→ [[The-Tree-of-Structural-Stability-&-Endurance]]
 
 ---
 
