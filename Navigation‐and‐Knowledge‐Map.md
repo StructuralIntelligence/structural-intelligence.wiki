@@ -35,6 +35,10 @@ Structural Intelligence
 
 ↓
 
+[[The-Tree-of-Structural-Stability-&-Endurance]]
+
+↓
+
 [[Atlas-Dictionary-of-Structural-Intelligence]]
 
 ↓
@@ -68,6 +72,10 @@ The foundational learning path and origin-law workbook.
 ### Visual Framework
 [[Tree-of-Structural-Intelligence]]  
 The canonical visual map of the Structural Intelligence framework and Atlas Dictionary index.
+
+### Stability & Endurance
+[[The-Tree-of-Structural-Stability-&-Endurance]]  
+The endurance and stress-distribution model mapping how environmental forces act across boundaries and load, where strain concentrates, how systems adapt or fail, and how domain subtrees connect to diagnostic assessments and toolkits.
 
 ### Language
 [[Atlas-Dictionary-of-Structural-Intelligence]]  
@@ -119,6 +127,21 @@ It maps:
 
 → [[Tree-of-Structural-Intelligence]]
 
+### 🛡️ Tree of Structural Stability & Endurance
+
+The Tree of Structural Stability & Endurance maps how environmental forces act upon structures, where strain concentrates, how systems fork between adaptation and failure, and how domain subtrees connect to diagnostic assessments and toolkits.
+
+It maps:
+
+* Environment, Boundaries, Forces, Load & Stress
+* Stress Distribution (Compression Zones, Tension Zones, Neutral Zones, Drift Zones & Weak Boundaries)
+* Adaptation or Failure (The Endurance Fork)
+* Stability or Collapse
+* New Conditions → Environment (Recursive Endurance Loop)
+* Subtree to Toolkit Pathway (Domain Subtree → Environmental Forces → Stress Distribution → Diagnostic Assessment → SI Toolkit → Purchase)
+
+→ [[The-Tree-of-Structural-Stability-&-Endurance]]
+
 **Universal Tree Visual:**  
 [https://structuralintelligence.llc/universal-tree.png](https://structuralintelligence.llc/universal-tree.png)
 
@@ -140,4 +163,4 @@ It maps:
 
 ---
 
-© 2026 Structural Intelligence LLC — Zenith Division
+© 2026 Structural Intelligence LLC — Zenith Division update
