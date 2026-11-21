@@ -76,9 +76,15 @@ Preservation-Oriented SI           Transformation-Oriented SI             Exploi
 
 The Tree of Structural Intelligence
 
-The Atlas Dictionary defines the canonical language of Structural Intelligence; the Tree of Structural Intelligence is its visual map—showing how foundational principles grow into structural analysis, record drift across core rings, diverge at the Structural Intelligence Paradox into three distinct pathways, and produce observable outcomes that determine survival, renewal, and evolution.
+The Atlas Dictionary defines the canonical language of Structural Intelligence; 
+the Tree of Structural Intelligence is its visual map—showing how foundational
+ principles grow into structural analysis, record drift across core rings, 
+diverge at the Structural Intelligence Paradox into three distinct pathways, 
+and produce observable outcomes that determine survival, renewal, and evolution.
 
-    Core Doctrine Principle: The same structural knowledge can be used to preserve a structure, transform a structure, or exploit a structure. The knowledge remains constant. The objective determines the pathway.
+    Core Doctrine Principle: The same structural knowledge can be used to preserve a structure, 
+transform a structure, or exploit a structure. The knowledge remains constant. The objective 
+determines the pathway.
 
                                      ┌─────────────────────┐
                                      │       CANOPY        │
@@ -210,7 +216,8 @@ control or gain.
 
 
 * 🟢 Left Branch (Preservation Pathway)
-**Definition:** The application of Structural Intelligence to protect, stabilize, and maintain an existing structure by reducing drift and improving long-term viability.
+**Definition:** The application of Structural Intelligence to protect, stabilize, and maintain an existing
+ structure by reducing drift and improving long-term viability.
 
 **Common Objective:** Preserve the existing structure while minimizing drift and extending continuity.
 
@@ -249,7 +256,12 @@ Controlled Deconstruction • Strategic Removal • Component Replacement • Ar
 * Replacing a failing organizational department to preserve the company.
 
 **Regenerative Outcomes (Seeds):**
-Structural Reset • Hazard Elimination • Systemic Continuity • Successor Emergence • Regenerative Growth • Macro-Preservation
+Structural Reset 
+• Hazard Elimination 
+• Systemic Continuity 
+• Successor Emergence 
+• Regenerative Growth 
+• Macro-Preservation
 
 **Dictionary Terms:** Transformation-Oriented Structural Intelligence • Macro-Preservation
 
