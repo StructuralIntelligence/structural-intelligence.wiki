@@ -246,7 +246,11 @@ to protect or renew the larger system to which it belongs.
 **Common Objective:** Sacrifice, modify, or replace a local structure to preserve or renew the larger system.
 
 **Key Mechanics:**
-Controlled Deconstruction • Strategic Removal • Component Replacement • Architectural Refactoring • Regenerative Reset
+Controlled Deconstruction 
+• Strategic Removal 
+• Component Replacement 
+• Architectural Refactoring 
+• Regenerative Reset
 
 **Example Applications:**
 * Pruning a diseased branch to save a tree.
