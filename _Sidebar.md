@@ -23,3 +23,4 @@ https://structuralintelligence.llc
 https://structuralintelligence.llc/universal-tree.png
 https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-of-origin
 https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-of-Structural-Intelligence
+https://github.com/StructuralIntelligence/structural-intelligence/wiki/The-Tree-of-Structural-Stability-&-Endurance
