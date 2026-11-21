@@ -201,8 +201,8 @@ its survival.
 service life.
 * 🟡 **Transformation SI (Renew):** Demolish unsafe sections or clear a condemned structure to protect the
 surrounding city block and make room for new growth.
-* 🔴 **Exploitation SI (Consume):** Strip valuable copper, materials, and equity while letting the building collapse.
-
+* 🔴 **Exploitation SI (Consume):** Strip valuable copper, materials, and equity while letting the building
+ collapse.
 
 
 **3. Example: A Human System**
@@ -272,13 +272,18 @@ Structural Reset
 
 
 * 🔴 Right Branch (Exploitation Pathway)
-**Definition:** The application of Structural Intelligence to identify vulnerabilities and extract value, influence,
- resources, or control regardless of systemic consequences.
+**Definition:** The application of Structural Intelligence to identify vulnerabilities and extract value,
+ influence, resources, or control regardless of systemic consequences.
 
-**Common Objective:** Leverage vulnerabilities to generate advantage, influence, control, or resource acquisition.
+**Common Objective:** Leverage vulnerabilities to generate advantage, influence, control, 
+or resource acquisition.
 
 **Key Mechanics:**
-Drift Exploitation • Vulnerability Use • Structural Consumption • Predatory Extraction • Advantage Acquisition
+Drift Exploitation 
+• Vulnerability Use 
+• Structural Consumption 
+• Predatory Extraction 
+• Advantage Acquisition
 
 **Example Applications:**
 * Manipulating psychological vulnerabilities for personal gain.
@@ -288,7 +293,12 @@ Drift Exploitation • Vulnerability Use • Structural Consumption • Predator
 * Political, social, or organizational manipulation that creates dependency and control.
 
 **Observable Outcomes (Fruit):**
-Strategic Advantage • Compliance • Influence • Control • Resource Gain • Dependency
+Strategic Advantage 
+• Compliance 
+• Influence 
+• Control 
+• Resource Gain 
+• Dependency
 
 **Dictionary Term:** Exploitation-Oriented Structural Intelligence
 
