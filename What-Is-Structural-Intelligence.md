@@ -105,6 +105,22 @@ Topics include:
 
 ---
 
+## Tree #3: The Tree of Structural Stability & Endurance
+
+**Tree #3: The Tree of Structural Stability & Endurance** maps how environmental forces act across boundaries and load, where strain concentrates across **Stress Distribution**, how structures fork into adaptation or failure (`Stability` or `Collapse`), how `New Conditions` loop back into `Environment`, and how domain subtrees connect to diagnostic assessments and toolkits.
+
+Topics include:
+* Environment, Boundaries, Forces, Load & Stress
+* Stress Distribution (Compression Zones, Tension Zones, Neutral Zones, Drift Zones & Weak Boundaries)
+* Adaptation or Failure (The Endurance Fork)
+* Stability or Collapse
+* New Conditions → Environment (Recursive Endurance Loop)
+* Subtree to Toolkit Pathway (Domain Subtree → Environmental Forces → Stress Distribution → Diagnostic Assessment → SI Toolkit → Purchase)
+
+→ [[The-Tree-of-Structural-Stability-&-Endurance]]
+
+---
+
 ## Relationship to the Structural Intelligence Framework
 
 Structural Intelligence  
@@ -118,6 +134,8 @@ SI = No SI
 SSI Tree of Origin (Tree #1)  
 ↓  
 Tree of Structural Intelligence (Tree #2)  
+↓  
+Tree of Structural Stability & Endurance (Tree #3)  
 ↓  
 Atlas Dictionary  
 ↓  
@@ -133,6 +151,7 @@ Structural Intelligence Canon
 * [[Ten-Commandments-of-Structural-Intelligence]]
 * [[Structural-Intelligence-Doctrine]]
 * [[Tree-of-Structural-Intelligence]]
+* [[The-Tree-of-Structural-Stability-&-Endurance]]
 * [[Atlas-Dictionary-of-Structural-Intelligence]]
 * [[Structural-Intelligence-Universe]]
 * [[Structural-Intelligence-Canon]]
@@ -148,6 +167,10 @@ See:
 🌳 **Tree #2: The Tree of Structural Intelligence** — The canonical operational visual map of the Structural Intelligence framework.  
 See:  
 → [[Tree-of-Structural-Intelligence]]
+
+🛡️ **Tree #3: The Tree of Structural Stability & Endurance** — Environmental forces, stress distribution, adaptation vs. failure, recursive loop, and toolkit pathway.  
+See:  
+→ [[The-Tree-of-Structural-Stability-&-Endurance]]
 
 ---
 
