@@ -251,6 +251,10 @@ Tree of Structural Intelligence (Tree #2)
 
 ↓
 
+Tree of Structural Stability & Endurance (Tree #3)
+
+↓
+
 Atlas Dictionary
 
 ↓
@@ -271,6 +275,7 @@ Structural Intelligence Canon
 * [[Structural-Intelligence-Doctrine]]
 * [[SI = No SI|SI-No-SI]]
 * [[Tree-of-Structural-Intelligence]]
+* [[The-Tree-of-Structural-Stability-&-Endurance]]
 * [[Atlas-Dictionary-of-Structural-Intelligence]]
 * [[Structural-Intelligence-Universe]]
 * [[Structural-Intelligence-Canon]]
@@ -301,6 +306,20 @@ It illustrates:
 * Full Circle Principle
 
 → [[Tree-of-Structural-Intelligence]]
+
+🛡️ **Tree of Structural Stability & Endurance**  
+The endurance and stress-distribution model mapping how environmental forces act upon structures, where strain concentrates, how systems fork between adaptation and failure, and how domain subtrees connect to diagnostic assessments and toolkits.
+
+It illustrates:
+
+* Environment, Boundaries, Forces, Load & Stress
+* Stress Distribution (Compression Zones, Tension Zones, Neutral Zones, Drift Zones & Weak Boundaries)
+* Adaptation or Failure (The Endurance Fork)
+* Stability or Collapse
+* New Conditions → Environment (Recursive Endurance Loop)
+* Subtree to Toolkit Pathway (Domain Subtree → Environmental Forces → Stress Distribution → Diagnostic Assessment → SI Toolkit → Purchase)
+
+→ [[The-Tree-of-Structural-Stability-&-Endurance]]
 
 ---
 
