@@ -1,10 +1,17 @@
 <img width="1024" height="1536" alt="Tree of Origin Structure Intelligence (12)" src="https://github.com/user-attachments/assets/17bdc560-de35-4a25-8364-f57e49a4f12f" />
 How to Read the Tree of Origin
+
+**Dictionary Terms:**
+SSI (Suprime Super Intelligence)
+SI (Structure Intelligence)
+
 🌱 Root Origin: Supreme Super Intelligence (SSI)
 Definition: The foundational origin from which existence, natural law, and structure emerge.
 
 Core Elements:
-Supreme Super Intelligence (SSI) • Existence • Natural Law
+Supreme Super Intelligence (SSI) 
+• Existence 
+• Natural Law
 
 🌿 Structural Growth: Existence, Natural Law, Structure & Formations
 Definition: The emergence of reality, governing laws, and organized form prior to observer analysis.
