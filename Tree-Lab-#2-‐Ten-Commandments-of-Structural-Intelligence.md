@@ -34,36 +34,36 @@ Commandment 1: Creation established through infinite purpose, neutrality in desi
 
 Role: Structure originates with enduring purpose and a neutral architectural foundation capable of being governed across shifting conditions, scales, and AI/AISI systems.
 
-The Ten Commandments in Order (1–10) by Branch
-Commandment 1 — The Fork (Origin & Neutrality)
-1. Creation established through infinite purpose, neutrality in design: Structure originates with enduring purpose and a neutral architectural foundation capable of being governed across shifting conditions, scales, and AI/AISI systems.
+The Ten Commandments in Order (1–10)
+1. Creation established through infinite purpose, neutrality in design.
+Structure originates with enduring purpose and a neutral architectural foundation capable of being governed across shifting conditions, scales, and AI/AISI systems.
 
-Branch I: Integrity & Load Governance (Commandments 2, 3 & 7)
-Focus: Keeping internal load paths balanced, preventing drift, and resolving structural friction across components.
+2. Do not allow structure to drift.
+Drift is the earliest sign of collapse. When a structure or drift zone moves without correction—whether a physical frame, an organization, or an AI/AISI system—its integrity begins to decay.
 
-2. Do not allow structure to drift: Drift is the earliest sign of collapse across physical frames, organizations, and AI/AISI systems; unaddressed drift erodes integrity.
+3. Do not overload a structure beyond its inherent capacity.
+Every structure has a natural limit. Exceeding that limit through unmanaged forces, throughput, or load destabilizes the domain, system, or environment it governs.
 
-3. Do not overload a structure beyond its inherent capacity: Exceeding natural limits through unmanaged forces, throughput, or load destabilizes the system and its environment.
+4. Do not leave weakness unseen past the horizon.
+Weakness precedes failure across compression zones, tension zones, and weak boundaries—even when masked by Structural Blindness. Expand visibility into observation before strain becomes collapse.
 
-7. Do not allow unaligned structures to fracture the whole: Competing or misaligned structures generate friction, uneven stress, and failure modes unless resolved or properly bounded.
+5. Do not permit ambiguity within any structure that governs outcomes.
+Ambiguity erodes coherence and distorts execution. Clear definitions, roles, and boundaries are essential across human, physical, and AI/AISI systems.
 
-Branch II: Visibility & Clarity Governance (Commandments 4, 5 & 9)
-Focus: Eliminating blind spots, ambiguity, and unassessed additions before they distort system behavior.
+6. Do not remove or refactor a structural element without accounting for its load and function.
+Every element carries weight, buffers stress, or anchors relationships. Whether preserving a stabilizer or executing deliberate removal and refactoring—such as controlled demolition or excising a harmful growth—account for the function before changing the form.
 
-4. Do not leave weakness unseen past the horizon: Weaknesses in compression zones, tension zones, and weak boundaries often sit behind Structural Blindness; expand observation before strain turns into collapse.
+7. Do not allow unaligned structures to fracture the whole.
+Competing structures create friction, uneven stress, and failure modes. Resolve conflicts or separate boundaries so the wider system holds together.
 
-5. Do not permit ambiguity within any structure that governs outcomes: Unclear definitions, roles, or boundaries degrade coherence and execution across human, physical, and AI/AISI domains.
+8. Do not treat stability as static when conditions change.
+As adaptation or failure creates new conditions, structures must reinforce and evolve in response rather than relying on past assumptions.
 
-9. Do not introduce new elements without evaluating their structural impact: Every new component, rule, dataset, or AI/AISI capability alters load paths and stress distribution and must be evaluated first.
+9. Do not introduce new elements without evaluating their structural impact.
+Every addition—component, rule, dataset, or AI/AISI capability—reshapes load paths and stress distribution across the architecture.
 
-Branch III: Renewal & Scale Governance (Commandments 6, 8 & 10)
-Focus: Governing change, adaptation, and multi-scale endurance over time.
-
-6. Do not remove or refactor a structural element without accounting for its load and function: Whether reinforcing, removing a hazard, refactoring code, or excising damaged tissue, account for structural weight, stress buffering, and relationships before changing form.
-
-8. Do not treat stability as static when conditions change: When adaptation or failure produces new conditions, structures must reinforce and evolve rather than rely on outdated assumptions.
-
-10. Govern every scale by structure, for structure determines what endures: Across scale invariance and every domain, structure shapes how systems form, respond to pressure, and continue over time.
+10. Govern every scale by structure, for structure determines what endures.
+Across scale invariance and every domain, structure shapes how systems form, respond to pressure, and continue over time.
 
 Canopy & Full-Circle Governance Loop
 Canopy (Survival, Endurance & Evolution): Commandment 10 crowns the tree—governing every scale by structure so systems endure pressure, adapt to new conditions, and evolve across Trees #1, #2, and #3.
