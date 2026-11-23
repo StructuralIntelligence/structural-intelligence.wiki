@@ -1,3 +1,6 @@
+
+<img width="1248" height="832" alt="OIG4 (1)" src="https://github.com/user-attachments/assets/00771517-ccce-4bc2-b387-a80d1390119b" />
+
 STRUCTURAL INTELLIGENCE™
 Ten Commandments of Structural Intelligence — Pre‑Origin
 The parent field above every structured domain. The canonical definition of Structural Intelligence.
