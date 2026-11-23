@@ -1,64 +1,6 @@
 
 <img width="1248" height="832" alt="OIG4 (1)" src="https://github.com/user-attachments/assets/00771517-ccce-4bc2-b387-a80d1390119b" />
 
-# Tree Lab #2: Ten Commandments of Structural Intelligence™ (Pre-Origin Canon)
-
-**Core Doctrine Principle:** Structure governs endurance across every scale. Foundational origin principles (SSI) and pathway-neutral capacity (SI) translate into ten governance rules that prevent drift, overload, structural blindness, ambiguity, unvetted changes, and misalignment.
-
----
-
-## Visual Map: The Tree of the Ten Commandments
-
-```text
-                        ┌─────────────────────────────────┐
-                        │             CANOPY              │
-                        │     SURVIVAL, ENDURANCE &       │
-                        │           EVOLUTION             │
-                        │ (C10: Govern Every Scale by     │
-                        │       Structure)                │
-                        └────────────────┬────────────────┘
-                                         │
-         ┌───────────────────────────────┼───────────────────────────────┐
-         │                               │                               │
-   BRANCH I: INTEGRITY           BRANCH II: VISIBILITY           BRANCH III: RENEWAL
-   & LOAD GOVERNANCE             & CLARITY GOVERNANCE            & SCALE GOVERNANCE
-  • C2: Do Not Allow Drift        • C4: Leave No Weakness Unseen  • C6: Account for Load/Func.
-  • C3: Do Not Overload Capacity  • C5: Permit No Ambiguity        • C8: Stability Not Static
-  • C7: No Fracture via Misalign. • C9: Evaluate New Elements     • C10: Govern Every Scale
-         │                               │                               │
-         └───────────────────────────────┼───────────────────────────────┘
-                                         │
-                          THE FORK (Pathway Neutrality)
-                         COMMANDMENT 1: PURPOSE & NEUTRALITY
-               Creation established through infinite purpose, neutrality
-              in design—capable of governing across shifting conditions,
-                         scales, and AI/AISI systems.
-                                         │
-                         CORE RINGS (Governance & Drift Record)
-          R1: Purpose/Neutrality → R2: Horizon → R3: Drift/Ambiguity →
-               R4: Load Evaluation → R5: Refactoring → R6: Continuity
-                                         │
-                            TRUNK (Core Capacity)
-                        STRUCTURAL INTELLIGENCE (SI)
-               Governs Stability & Reshapes Under Pressure Across
-               Trees #1 (Origin), #2 (Action/Outcome), & #3 (Load/Stress)
-                                         │
-                          ROOT SYSTEM (Pre-Origin Foundation)
-                        SUPREME SUPER INTELLIGENCE (SSI)
-                                         │
-                           ├─ Structure & Order
-                           ├─ Pattern & Relationship
-                           ├─ Hierarchy & Natural Law
-                           └─ Origin Law: "If it contains structure,
-                              it belongs to & is derived from SI."
-                                         │
-        ┌────────────────────────────────┴────────────────────────────────┐
-        │ (Recursive Renewal Across Trees #1, #2, and #3)                 │
-        ▼                                                                 │
-  NEW CONDITIONS EMERGE ──► PRESSURE & DRIFT ──► OBSERVATION ────────────┘
-                 THE TEN COMMANDMENTS FEEDBACK LOOP
-
-
 How to Read the Tree
 Root System (Pre-Origin Foundation)
 Definition: The origin source and governing law beneath every commandment: If it contains structure, it belongs to and is derived from Structural Intelligence.
@@ -139,3 +81,60 @@ Related Wiki & Web References
 [[The-Tree-of-Structural-Stability-&-Endurance]]
 
 [Structural Intelligence](https://structuralintelligence.llc/)
+
+# Tree Lab #2: Ten Commandments of Structural Intelligence™ (Pre-Origin Canon)
+
+**Core Doctrine Principle:** Structure governs endurance across every scale. Foundational origin principles (SSI) and pathway-neutral capacity (SI) translate into ten governance rules that prevent drift, overload, structural blindness, ambiguity, unvetted changes, and misalignment.
+
+---
+
+## Visual Map: The Tree of the Ten Commandments
+
+```text
+                        ┌─────────────────────────────────┐
+                        │             CANOPY              │
+                        │     SURVIVAL, ENDURANCE &       │
+                        │           EVOLUTION             │
+                        │ (C10: Govern Every Scale by     │
+                        │       Structure)                │
+                        └────────────────┬────────────────┘
+                                         │
+         ┌───────────────────────────────┼───────────────────────────────┐
+         │                               │                               │
+   BRANCH I: INTEGRITY           BRANCH II: VISIBILITY           BRANCH III: RENEWAL
+   & LOAD GOVERNANCE             & CLARITY GOVERNANCE            & SCALE GOVERNANCE
+  • C2: Do Not Allow Drift        • C4: Leave No Weakness Unseen  • C6: Account for Load/Func.
+  • C3: Do Not Overload Capacity  • C5: Permit No Ambiguity        • C8: Stability Not Static
+  • C7: No Fracture via Misalign. • C9: Evaluate New Elements     • C10: Govern Every Scale
+         │                               │                               │
+         └───────────────────────────────┼───────────────────────────────┘
+                                         │
+                          THE FORK (Pathway Neutrality)
+                         COMMANDMENT 1: PURPOSE & NEUTRALITY
+               Creation established through infinite purpose, neutrality
+              in design—capable of governing across shifting conditions,
+                         scales, and AI/AISI systems.
+                                         │
+                         CORE RINGS (Governance & Drift Record)
+          R1: Purpose/Neutrality → R2: Horizon → R3: Drift/Ambiguity →
+               R4: Load Evaluation → R5: Refactoring → R6: Continuity
+                                         │
+                            TRUNK (Core Capacity)
+                        STRUCTURAL INTELLIGENCE (SI)
+               Governs Stability & Reshapes Under Pressure Across
+               Trees #1 (Origin), #2 (Action/Outcome), & #3 (Load/Stress)
+                                         │
+                          ROOT SYSTEM (Pre-Origin Foundation)
+                        SUPREME SUPER INTELLIGENCE (SSI)
+                                         │
+                           ├─ Structure & Order
+                           ├─ Pattern & Relationship
+                           ├─ Hierarchy & Natural Law
+                           └─ Origin Law: "If it contains structure,
+                              it belongs to & is derived from SI."
+                                         │
+        ┌────────────────────────────────┴────────────────────────────────┐
+        │ (Recursive Renewal Across Trees #1, #2, and #3)                 │
+        ▼                                                                 │
+  NEW CONDITIONS EMERGE ──► PRESSURE & DRIFT ──► OBSERVATION ────────────┘
+                 THE TEN COMMANDMENTS FEEDBACK LOOP
