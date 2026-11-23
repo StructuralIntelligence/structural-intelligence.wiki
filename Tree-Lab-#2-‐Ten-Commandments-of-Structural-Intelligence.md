@@ -5,7 +5,17 @@ How to Read the Tree
 Root System (Pre-Origin Foundation)
 Definition: The origin source and governing law beneath every commandment: If it contains structure, it belongs to and is derived from Structural Intelligence.
 
-Core Elements: Supreme Super Intelligence (SSI) • Structure • Order • Pattern • Relationship • Hierarchy • Natural Law • Scale Invariance • Structural Horizon • Structural Blindness • Observation (Tree #1).
+Core Elements: Supreme Super Intelligence (SSI) 
+• Structure 
+• Order 
+• Pattern 
+• Relationship 
+• Hierarchy 
+• Natural Law 
+• Scale Invariance 
+• Structural Horizon 
+• Structural Blindness 
+• Observation (Tree #1).
 
 Trunk (Structural Intelligence Capacity)
 Definition: The central capacity that translates structural insight into action across Tree #2 (Understanding → Action → Outcome → Continuation) and Tree #3 (Environment → Boundaries → Forces → Load → Stress → Adaptation/Failure → Stability/Collapse → New Conditions).
@@ -18,15 +28,10 @@ Definition: The progressive checkpoints where structural integrity is tested and
 Key Rings:
 
 Ring 1: Infinite Purpose & Neutrality in Design
-
 Ring 2: Horizon & Blindness Check (unseen strain vs. observation)
-
 Ring 3: Drift & Ambiguity Detection
-
 Ring 4: Capacity & Load Path Verification
-
 Ring 5: Controlled Refactoring & Alignment
-
 Ring 6: Dynamic Stability & Scale Continuity
 
 The Fork: Commandment 1 (Origin & Neutrality)
@@ -71,18 +76,13 @@ Canopy (Survival, Endurance & Evolution): Commandment 10 crowns the tree—gover
 Full-Circle Loop: Pre-Origin Foundation (SSI) → Purpose & Neutrality (1) → Visibility & Clarity (4, 5) → Drift, Load & Alignment Controls (2, 3, 7, 9) → Refactoring & Adaptive Evolution (6, 8, 10) → New Conditions → Continuous Re-Evaluation.
 
 Related Wiki & Web References
+
 [[Ten-Commandments-of-Structural-Intelligence]]
-
 [[Structural-Intelligence-Doctrine]]
-
 [[Atlas-Dictionary-of-Structural-Intelligence]]
-
 [[Tree-of-origin]]
-
 [[Tree-of-Structural-Intelligence]]
-
 [[The-Tree-of-Structural-Stability-&-Endurance]]
-
 [Structural Intelligence](https://structuralintelligence.llc/)
 
 ```text
