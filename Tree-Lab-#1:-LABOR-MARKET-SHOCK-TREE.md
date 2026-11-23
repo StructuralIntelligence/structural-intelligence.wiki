@@ -5,9 +5,8 @@ Tree Lab #1 applies the Structural Intelligence methodology to workforce develop
 
 Workforce Doctrine Principle: Long-term workforce stability emerges from the alignment of individual attributes, skills, knowledge, and capabilities with real opportunities. Market disruptions create stress events that force adaptation, re-routing, or decline. Individuals who maximize transferability, reduce bottlenecks, and continually compound value creation are better positioned for resilience and advancement.
 
-================================================================================
+
     TREE LAB #1: VOCATIONAL & WORKFORCE INTELLIGENCE
-================================================================================
 
   [CORE WORKFORCE LOOP]                        [SHOCK & PIVOT BRANCH]
 
