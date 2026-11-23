@@ -85,54 +85,60 @@ Related Wiki & Web References
 [[The-Tree-of-Structural-Stability-&-Endurance]]
 [Structural Intelligence](https://structuralintelligence.llc/)
 
+# The Ten Commandments of Structural Intelligence™ (Universal Pre‑Origin Canon)
+
 ```text
-                        ┌─────────────────────────────────┐
-                        │             CANOPY              │
-                        │     SURVIVAL, ENDURANCE &       │
-                        │           EVOLUTION             │
-                        │ (C10: Govern Every Scale by     │
-                        │       Structure)                │
-                        └────────────────┬────────────────┘
-                                         │
-         ┌───────────────────────────────┼───────────────────────────────┐
-         │                               │                               │
-   BRANCH I: INTEGRITY           BRANCH II: VISIBILITY           BRANCH III: RENEWAL
-   & LOAD GOVERNANCE             & CLARITY GOVERNANCE            & SCALE GOVERNANCE
-  • C2: Do Not Allow Drift        • C4: Leave No Weakness Unseen  • C6: Account for Load/Func.
-  • C3: Do Not Overload Capacity  • C5: Permit No Ambiguity        • C8: Stability Not Static
-  • C7: No Fracture via Misalign. • C9: Evaluate New Elements     • C10: Govern Every Scale
-         │                               │                               │
-         └───────────────────────────────┼───────────────────────────────┘
-                                         │
-                          THE FORK (Pathway Neutrality)
-                         COMMANDMENT 1: PURPOSE & NEUTRALITY
-               Creation established through infinite purpose, neutrality
-              in design—capable of governing across shifting conditions,
-                         scales, and AI/AISI systems.
-                                         │
-                         CORE RINGS (Governance & Drift Record)
-          R1: Purpose/Neutrality → R2: Horizon → R3: Drift/Ambiguity →
-               R4: Load Evaluation → R5: Refactoring → R6: Continuity
-                                         │
-                            TRUNK (Core Capacity)
-                        STRUCTURAL INTELLIGENCE (SI)
-               Governs Stability & Reshapes Under Pressure Across
-               Trees #1 (Origin), #2 (Action/Outcome), & #3 (Load/Stress)
-                                         │
-                          ROOT SYSTEM (Pre-Origin Foundation)
-                        SUPREME SUPER INTELLIGENCE (SSI)
-                                         │
-                           ├─ Structure & Order
-                           ├─ Pattern & Relationship
-                           ├─ Hierarchy & Natural Law
-                           └─ Origin Law: "If it contains structure,
-                              it belongs to & is derived from SI."
-                                         │
-        ┌────────────────────────────────┴────────────────────────────────┐
-        │ (Recursive Renewal Across Trees #1, #2, and #3)                 │
-        ▼                                                                 │
-  NEW CONDITIONS EMERGE ──► PRESSURE & DRIFT ──► OBSERVATION ────────────┘
-                 THE TEN COMMANDMENTS FEEDBACK LOOP
+                       ┌───────────────────────────────────────┐
+                       │                CANOPY                 │
+                       │       SURVIVAL & SCALE ENDURANCE      │
+                       │  10. Govern every scale by structure, │
+                       │      for structure determines what    │
+                       │      endures.                         │
+                       └───────────────────┬───────────────────┘
+                                           │
+         ┌─────────────────────────────────┼─────────────────────────────────┐
+         │                                 │                                 │
+   UPPER-LEFT BRANCH                UPPER-CENTER BRANCH                UPPER-RIGHT BRANCH
+   (Commandments 7 & 8)               (Commandment 9)                    (Commandment 10)
+  7. Do not allow unaligned         9. Do not introduce new            10. Govern every scale by
+     structures to fracture            elements without evaluating         structure, for structure
+     the whole.                        their structural impact.            determines what endures.
+  8. Do not treat stability as
+     static when conditions change.
+         │                                 │                                 │
+         └─────────────────────────────────┼─────────────────────────────────┘
+                                           │
+                                  MIDDLE FORK
+                            (Commandments 4, 5 & 6)
+                     4. Do not leave weakness unseen past the horizon.
+                     5. Do not permit ambiguity within any structure
+                        that governs outcomes.
+                     6. Do not remove or refactor a structural element
+                        without accounting for its load and function.
+                                           │
+                                CORE RINGS (1–3)
+                        1. Creation established through
+                           infinite purpose, neutrality in design.
+                        2. Do not allow structure to drift.
+                        3. Do not overload a structure beyond
+                           its inherent capacity.
+                                           │
+                                     TRUNK
+                          STRUCTURAL INTELLIGENCE (SI)
+                 Governs stability & reshapes structures under
+                 pressure across physical, organizational, human,
+                           and AI/AISI systems.
+                                           │
+                                  ROOT SYSTEM
+                       SUPREME SUPER INTELLIGENCE (SSI)
+                   Origin of structure, order, pattern, hierarchy,
+                    and natural law across scale invariance.
+                                           │
+        ┌──────────────────────────────────┴──────────────────────────────────┐
+        │ (Recursive Renewal Across Conditions, Drift & Observation)            │
+        ▼                                                                     │
+  NEW CONDITIONS EMERGE ──► PRESSURE & DRIFT ──► OBSERVATION & GOVERNANCE ────┘
+                   THE TEN COMMANDMENTS CONTINUITY LOOP 
 
 *(Note: In the tree branches above, Commandments 2–10 are grouped by architectural function—Integrity & Load,
  Visibility & Clarity, and Renewal & Scale—while listed in strict numerical order 1 through 10 in the reference 
