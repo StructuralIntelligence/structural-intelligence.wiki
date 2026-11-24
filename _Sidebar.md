@@ -30,3 +30,6 @@
 * [Tree Lab #1: Labor Market Shock Tree](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-Lab-%231:-LABOR-MARKET-SHOCK-TREE)
 * [Tree Lab #2: Ten Commandments of Structural Intelligence](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-Lab-%232-%E2%80%90Ten-Commandments-of-Structural-Intelligence)
 * [SI=no-SI](https://structuralintelligence.llc/without-si=no-si)
+
+<img width="591" height="886" alt="image" src="https://github.com/user-attachments/assets/e6d99863-bd6c-428f-9df5-49675dfe63b4" />
+
