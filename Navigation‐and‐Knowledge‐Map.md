@@ -24,7 +24,7 @@ Structural Intelligence
 
 ↓
 
-(https://structuralintelligence.llc/without-si=no-si)
+[si=no-si](https://structuralintelligence.llc/without-si=no-si)
 
 ↓
 
