@@ -10,7 +10,7 @@
 
 ### Core
 * [[Structural-Intelligence-Doctrine]]
-* [[SI-No-SI]]
+* [Book-1-It-Contains-Structure,-It-Belongs-to-Structural-Intelligence)]
 * [[Atlas-Dictionary-of-Structural-Intelligence]]
 
 ### Architecture
