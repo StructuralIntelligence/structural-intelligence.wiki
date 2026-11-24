@@ -143,7 +143,7 @@ Topics include:
 * Universal Doctrine
 * Ultimate Self
 
-→ [si=no-si](https://structuralintelligence.llc/without-si=no-si)
+→ [SI=no-SI](https://structuralintelligence.llc/without-si=no-si)
 
 ---
 
