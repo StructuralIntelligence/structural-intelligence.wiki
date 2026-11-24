@@ -132,7 +132,6 @@ The Atlas Dictionary establishes the language layer of Structural Intelligence t
 → [[Atlas Dictionary of Structural Intelligence]]
 
 ---
-[SI=no-SI](https://structuralintelligence.llc/without-si=no-si)
 
 The introductory doctrine volume establishing the Origin Law of Structure.
 
@@ -144,7 +143,7 @@ Topics include:
 * Universal Doctrine
 * Ultimate Self
 
-→ [[SI = No SI|SI-No-SI]]
+→ [si=no-si](https://structuralintelligence.llc/without-si=no-si)
 
 ---
 
@@ -178,7 +177,7 @@ Each division operates within the Structural Intelligence Universe while remaini
 ### Publications
 
 [https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
-[si=no-si](https://structuralintelligence.llc/without-si=no-si)
+[SI=no-SI](https://structuralintelligence.llc/without-si=no-si)
 ---
 
 # Structural Intelligence Knowledge Map
