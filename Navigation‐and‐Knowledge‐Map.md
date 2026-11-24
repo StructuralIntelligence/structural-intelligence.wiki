@@ -24,7 +24,7 @@ Structural Intelligence
 
 ↓
 
-[[SI-No-SI]]
+[[SI-No-SI]][SI = No SI](https://structuralintelligence.llc/without-si=no-si)
 
 ↓
 
