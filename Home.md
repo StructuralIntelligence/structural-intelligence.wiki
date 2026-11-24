@@ -177,6 +177,7 @@ Each division operates within the Structural Intelligence Universe while remaini
 ### Publications
 
 [https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
+
 [SI=no-SI](https://structuralintelligence.llc/without-si=no-si)
 ---
 
