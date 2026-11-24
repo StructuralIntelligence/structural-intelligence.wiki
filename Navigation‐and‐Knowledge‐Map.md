@@ -63,7 +63,7 @@ The governing principles of structure.
 The primary ontology and framework.
 
 ### Education
-[[SI-No-SI]]  
+[SI=no-SI](https://structuralintelligence.llc/without-si=no-si) 
 The foundational learning path and origin-law workbook.
 
 ### Visual Framework
