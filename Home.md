@@ -119,7 +119,7 @@ The canonical model mapping systemic structural evolution, civilization-scale co
 
 ---
 
-### 🧭 Tree #5: Your Invisible Power — The Internal Architecture Tree
+### 🧭 [[Tree #5: Your Invisible Power — The Internal Architecture Tree]]
 
 The internal human architecture companion to the Structural Intelligence framework, mapping the complete pathway of personal structural development from internal alignment to Structural Infinity.
 
