@@ -25,7 +25,7 @@
 * [Tree of Structural Intelligence (Tree #2)](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-of-Structural-Intelligence)
 * [Tree of Structural Stability & Endurance (Tree #3)](https://github.com/StructuralIntelligence/structural-intelligence/wiki/The-Tree-of-Structural-Stability-&-Endurance)
 * [Structural Ascension Tree (Tree #4)](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Structural-Ascension-Tree)
-* [Your Invisible Power: The Internal Architecture Tree (Tree #5)](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Your-Invisible-Power-The-Internal-Architecture-Tree)
+* [Your Invisible Power: The Internal Architecture Tree (Tree #5)](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-%235:-Your-Invisible-Power)
 * [Tree Lab #1: Labor Market Shock Tree](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-Lab-%231:-LABOR-MARKET-SHOCK-TREE)
 * [Tree Lab #2: Ten Commandments of Structural Intelligence](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-Lab-%232-%E2%80%90Ten-Commandments-of-Structural-Intelligence)
 * [SI=no-SI](https://structuralintelligence.llc/without-si=no-si)
