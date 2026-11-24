@@ -131,7 +131,7 @@ Topics include:
 * The 56 Navigator Index & Diagnostic System
 * Structural Infinity & The Full Circle Principle
 
-→ [[Your Invisible Power: The Internal Architecture Tree|Your-Invisible-Power-The-Internal-Architecture-Tree]]
+→* [Your Invisible Power: The Internal Architecture Tree (Tree #5)](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-%235:-Your-Invisible-Power)
 
 ---
 
