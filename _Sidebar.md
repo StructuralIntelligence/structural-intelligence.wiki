@@ -31,5 +31,6 @@
 * [Tree Lab #2: Ten Commandments of Structural Intelligence](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-Lab-%232-%E2%80%90Ten-Commandments-of-Structural-Intelligence)
 * [SI=no-SI](https://structuralintelligence.llc/without-si=no-si)
 
-<img width="197" height="295.3" alt="image" src="https://github.com/user-attachments/assets/e6d99863-bd6c-428f-9df5-49675dfe63b4" />
+<img width="213.3" height="20" alt="sentinel-icon (2)" src="https://github.com/user-attachments/assets/a7449d43-aef0-4449-a68d-09c97802730b" />
+
 
