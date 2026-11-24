@@ -1,8 +1,3 @@
-<p align="center">
-  <img width="195" height="130" alt="menubar2" src="https://github.com/user-attachments/assets/3c025bee-3121-4632-aa7b-575073c26280" />
-</p>
-# Navigation and Knowledge Map
-
 [Structural Intelligence Knowledge System](https://structuralintelligence.llc/without-si%3Dno-si)
 
 ## Structural Intelligence Knowledge System
@@ -37,7 +32,7 @@ Structural Intelligence
 
 ↓
 
-[[The-Tree-of-Structural-Stability-and-Endurance]]
+[[The-Tree-of-Structural-Stability-&-Endurance]]
 
 ↓
 
@@ -76,7 +71,7 @@ The foundational learning path and origin-law workbook.
 The canonical visual map of the Structural Intelligence framework and Atlas Dictionary index.
 
 ### Stability & Endurance
-[[The-Tree-of-Structural-Stability-and-Endurance]]  
+[[The-Tree-of-Structural-Stability-&-Endurance]]  
 The endurance and stress-distribution model mapping how environmental forces act across boundaries and load, where strain concentrates, how systems adapt or fail, and how domain subtrees connect to diagnostic assessments and toolkits.
 
 ### Language
@@ -142,7 +137,7 @@ It maps:
 * New Conditions → Environment (Recursive Endurance Loop)
 * Subtree to Toolkit Pathway (Domain Subtree → Environmental Forces → Stress Distribution → Diagnostic Assessment → SI Toolkit → Purchase)
 
-→ [[The-Tree-of-Structural-Stability-and-Endurance]]
+→ [[The-Tree-of-Structural-Stability-&-Endurance]]
 
 **Universal Tree Visual:**  
 [https://structuralintelligence.llc/universal-tree.png](https://structuralintelligence.llc/universal-tree.png)
