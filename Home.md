@@ -103,6 +103,38 @@ Topics include:
 
 ---
 
+### 🛡️ Tree #3: Tree of Structural Stability & Endurance
+
+The canonical visual architecture governing how structures absorb load, resist fracture, prevent drift, and endure across time.
+
+→ [[Tree of Structural Stability & Endurance|The-Tree-of-Structural-Stability-&-Endurance]]
+
+---
+
+### 🚀 Tree #4: Structural Ascension Tree
+
+The canonical model mapping systemic structural evolution, civilization-scale coherence, Structural Infinity, and Meta-Genesis.
+
+→ [[Structural Ascension Tree|Structural-Ascension-Tree]]
+
+---
+
+### 🧭 Tree #5: Your Invisible Power — The Internal Architecture Tree
+
+The internal human architecture companion to the Structural Intelligence framework, mapping the complete pathway of personal structural development from internal alignment to Structural Infinity.
+
+Topics include:
+
+* Root System (*Structure > Force*, *Clarity > Intensity*, *Coherence > Control*)
+* Five Structural Realms (*Foundation*, *Stability*, *Mobility*, *Ascent*, *Destiny*)
+* Structural Gravity (The Shift From Chasing to Attraction)
+* The 56 Navigator Index & Diagnostic System
+* Structural Infinity & The Full Circle Principle
+
+→ [[Your Invisible Power: The Internal Architecture Tree|Your-Invisible-Power-The-Internal-Architecture-Tree]]
+
+---
+
 ### 🌌 Structural Intelligence Universe
 
 The organizational architecture of the Structural Intelligence ecosystem.
@@ -179,6 +211,7 @@ Each division operates within the Structural Intelligence Universe while remaini
 [https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
 
 [SI=no-SI](https://structuralintelligence.llc/without-si=no-si)
+
 ---
 
 # Structural Intelligence Knowledge Map
@@ -196,6 +229,12 @@ SI = No SI
 SSI Tree of Origin (Tree #1)  
 ↓  
 Tree of Structural Intelligence (Tree #2)  
+↓  
+Tree of Structural Stability & Endurance (Tree #3)  
+↓  
+Structural Ascension Tree (Tree #4)  
+↓  
+Your Invisible Power: The Internal Architecture Tree (Tree #5)  
 ↓  
 Atlas Dictionary  
 ↓  
