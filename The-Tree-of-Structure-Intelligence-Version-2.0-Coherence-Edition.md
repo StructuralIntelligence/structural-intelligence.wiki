@@ -82,7 +82,10 @@ Expansion-Joint Principle: A structure may intentionally sacrifice local uniform
 
 Core Distinction: Structural Coherence creates understanding; Coherence Calibration creates resilience.
 
-Dictionary Terms: Structural Coherence Calibration • Resilience • Law of Calibrated Coherence • Expansion-Joint Principle
+Dictionary Terms: Structural Coherence Calibration 
+• Resilience 
+• Law of Calibrated Coherence 
+• Expansion-Joint Principle
 
 🔀 The Fork (Pathway Divergence)
 Definition: The point where calibrated structural coherence diverges into three distinct pathways depending upon the objective being pursued.
@@ -121,7 +124,11 @@ Definition: The application of Structural Intelligence to protect, stabilize, an
 
 Common Objective: Preserve the existing structure while minimizing drift and extending continuity.
 
-Key Mechanics: Drift Reduction • Reinforcement • Stabilization • Adaptation • Sustainability
+Key Mechanics: Drift Reduction 
+• Reinforcement 
+• Stabilization 
+• Adaptation 
+• Sustainability
 
 Example Applications:
 
@@ -158,7 +165,12 @@ Refactoring failing software architecture to sustain the platform.
 
 Replacing a failing organizational department to preserve the company.
 
-Regenerative Outcomes (Seeds): Structural Reset • Hazard Elimination • Systemic Continuity • Successor Emergence • Regenerative Growth • Macro-Preservation
+Regenerative Outcomes (Seeds): Structural Reset 
+• Hazard Elimination 
+• Systemic Continuity 
+• Successor Emergence 
+• Regenerative Growth 
+• Macro-Preservation
 
 Dictionary Terms: Transformation-Oriented Structural Intelligence • Macro-Preservation
 
@@ -167,7 +179,11 @@ Definition: The application of Structural Intelligence to identify vulnerabiliti
 
 Common Objective: Leverage vulnerabilities to generate advantage, influence, control, or resource acquisition.
 
-Key Mechanics: Drift Exploitation • Vulnerability Use • Structural Consumption • Predatory Extraction • Advantage Acquisition
+Key Mechanics: Drift Exploitation 
+• Vulnerability Use 
+• Structural Consumption 
+• Predatory Extraction 
+• Advantage Acquisition
 
 Example Applications:
 
@@ -181,7 +197,12 @@ Monopolistic strategies that weaken competitors for unilateral advantage.
 
 Political, social, or organizational manipulation that creates dependency and control.
 
-Observable Outcomes (Fruit): Strategic Advantage • Compliance • Influence • Control • Resource Gain • Dependency
+Observable Outcomes (Fruit): Strategic Advantage 
+• Compliance 
+• Influence 
+• Control 
+• Resource Gain 
+• Dependency
 
 Dictionary Term: Exploitation-Oriented Structural Intelligence
 
