@@ -5,8 +5,6 @@
 
 The **Structural Ascension Tree** is built on the foundation of [**Your Invisible Power**](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/Your%20Invisible%20Power.md) and represents the complete developmental pathway of **Structural Intelligence (SI)**—illustrating the progression from recognition to regeneration across increasing levels of structural altitude.
 
-> **Wiki Navigation:** [[Home]] · [[Your Invisible Power]] · [[Tree #1 - SSI Tree of Origin]] · [[Tree #2 - Tree of Structural Intelligence]] · [[Tree #3 - Structural Stability & Endurance]] · [[Structural Ascension Tree]]
-
 ---
 
 ## 1. Root System (Foundation)
