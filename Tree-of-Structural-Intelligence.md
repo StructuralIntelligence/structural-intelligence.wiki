@@ -1,9 +1,13 @@
 
-<img width="1024" height="1536" alt="1240x1536v2 0" src="https://github.com/user-attachments/assets/372ae033-2a1d-4e68-8114-11404c521f5e" />
+<img width="1024" height="1536" alt="Designer tree(9)" src="https://github.com/user-attachments/assets/7f003813-e2c5-4137-8d9d-3d5541fd4e58" />
+
+
 
 
 The **Atlas Dictionary** defines the canonical language of Structural Intelligence; the **Tree of Structural Intelligence** 
-is its visual map—showing how foundational principles grow into structural analysis, record drift across core rings, fork at 
+is its visual map—showing how foundational pr
+
+inciples grow into structural analysis, record drift across core rings, fork at 
 the Structural Intelligence Paradox into three distinct pathways, and produce observable outcomes and regenerative seeds that 
 determine survival, renewal, and evolution.
 
