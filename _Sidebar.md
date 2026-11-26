@@ -1,4 +1,5 @@
 ### Resources
+* [Structural Intelligence Origin](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Structural-Intelligence-Origin)
 * [Structural Intelligence](https://structuralintelligence.llc)
 * [Universal Tree Diagram](https://structuralintelligence.llc/universal-tree.png)
 * [SSI Tree of Origin (Tree #1)](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-of-origin)
