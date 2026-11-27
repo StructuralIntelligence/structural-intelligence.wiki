@@ -5,6 +5,7 @@
 * [SSI Tree of Origin (Tree #1)](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-of-origin)
 * [Tree of Structural Intelligence (Tree #2)](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-of-Structural-Intelligence)
 * [Tree of Structural Intelligence v2.0 (Coherence Edition)](https://github.com/StructuralIntelligence/structural-intelligence/wiki/The-Tree-of-Structure-Intelligence-Version-2.0-Coherence-Edition)
+* [Structural Intelligence Debate Tree](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Structural-Intelligence-Debate-Tree.md)
 * [Tree of Structural Stability & Endurance (Tree #3)](https://github.com/StructuralIntelligence/structural-intelligence/wiki/The-Tree-of-Structural-Stability-&-Endurance)
 * [Structural Ascension Tree (Tree #4)](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Structural-Ascension-Tree)
 * [Your Invisible Power: The Internal Architecture Tree (Tree #5)](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Tree-%235:-Your-Invisible-Power)
