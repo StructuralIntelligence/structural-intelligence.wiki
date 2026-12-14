@@ -142,4 +142,4 @@ Reorganizing expressions and workflows for higher efficiency and lower friction.
 
 ## Captain Cannon's Rare Air Observation
 
-> "When two learners reach the same answer, the difference is often not intelligence, but structur
+> "When two learners reach the same answer, the difference is often not intelligence, but structure
