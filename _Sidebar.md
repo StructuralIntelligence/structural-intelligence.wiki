@@ -1,5 +1,9 @@
 ---
 
+Here is the updated **Resources** section with `[Chronological Education Development Tree](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Chronological-Education-Development-Tree.md)` added and formatted as clean Markdown links.
+
+---
+
 ### Resources
 
 * [Structural Intelligence Origin](https://github.com/StructuralIntelligence/structural-intelligence/wiki/Structural-Intelligence-Origin)
